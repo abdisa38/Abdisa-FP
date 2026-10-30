@@ -132,37 +132,69 @@ function SectionHeading({
 
 const projects = [
   {
-    id: "kiray",
-    name: "AddisKiray",
+    id: "ctc",
+    name: "CTC Learning Platform",
     type: "Full-stack",
-    category: "AI-POWERED REAL ESTATE",
+    category: "EDUCATION & DEVELOPER COMMUNITY",
     description:
-      "A better way to find a place to call home. AI search, real-time chat, and a complete rental experience.",
-    tags: ["React", "TypeScript", "Node.js", "MongoDB", "Gemini AI"],
-    live: "https://addiskiray.pro.et/",
-    repo: "KirayAddis",
+      "A space to learn, build, and grow. Hands-on coding courses, progress tracking, and an engaged student developer community.",
+    tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+    live: "https://www.ctc2026.codes/",
+    repo: "CTC-Club1",
+    image: "/images/ctc learning platform.jpg",
+    url: "ctc2026.codes",
   },
   {
     id: "mwu",
     name: "MWU Digital Clearance",
     type: "Full-stack",
-    category: "UNIVERSITY PLATFORM",
+    category: "ENTERPRISE UNIVERSITY PLATFORM",
     description:
-      "From six desks to one simple flow. Digital clearance and secure, QR-verified certificates.",
-    tags: ["Next.js", "TypeScript", "Express", "MongoDB"],
+      "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
+    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
     live: "https://mwu.pro.et",
     repo: "mwuu-cms-web-based",
+    image: "/images/mwu cms.jpg",
+    url: "mwu.pro.et",
   },
   {
-    id: "ctc",
-    name: "CTC Learning Platform",
+    id: "kiray",
+    name: "AddisKiray",
     type: "Full-stack",
-    category: "EDUCATION & COMMUNITY",
+    category: "AI-POWERED REAL ESTATE",
     description:
-      "A space to learn, build, and grow. Courses, progress tracking, and a connected developer community.",
-    tags: ["React", "TypeScript", "Node.js", "Material UI"],
-    live: "https://www.ctc2026.codes/",
-    repo: "CTC-Club1",
+      "A better way to find a place to call home. Natural language AI conversational property matching using Google Gemini 2.0 and real-time chat.",
+    tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Gemini 2.0 AI"],
+    live: "https://addiskiray.pro.et/",
+    repo: "KirayAddis",
+    image: "/images/Addis Kiray.jpg",
+    url: "addiskiray.pro.et",
+  },
+  {
+    id: "odaroba",
+    name: "Oda Roba General Hospital",
+    type: "Full-stack",
+    category: "HEALTHCARE MANAGEMENT SYSTEM",
+    description:
+      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
+    live: "https://odarobahospital.pro.et/",
+    repo: "oda-roba-hospital",
+    image: "/images/oda roba hospital.jpg",
+    url: "odaroba.pro.et",
+  },
+  {
+    id: "ilillii",
+    name: "Ilillii Bar & Restaurant",
+    type: "Full-stack",
+    category: "HOSPITALITY & DINING MANAGEMENT",
+    description:
+      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+    live: "https://ilillii-restauarant.pro.et/",
+    repo: "Ilillii-bar-and-restaurant",
+    image: "/images/ililli restaurant.jpg",
+    url: "ilillii.pro.et",
   },
   {
     id: "hotel",
@@ -170,10 +202,12 @@ const projects = [
     type: "Frontend",
     category: "HOSPITALITY EXPERIENCE",
     description:
-      "A welcoming digital stay. Room discovery, smooth booking flows, and a taste of local travel.",
-    tags: ["Next.js", "Tailwind CSS", "Framer Motion"],
+      "Luxury hotel web application featuring interactive room discovery, smooth reservation booking flows, and curated regional travel showcase.",
+    tags: ["Next.js", "Tailwind CSS", "Framer Motion", "Swiper.js"],
     live: "https://rashotel.pro.et",
     repo: "Ras-hotel",
+    image: "/images/ras hotel.jpg",
+    url: "rashotel.pro.et",
   },
 ]
 
@@ -192,261 +226,34 @@ function BrowserFrame({ url, children }: BrowserFrameProps) {
           <i />
         </div>
         <span>{url}</span>
-        <ExternalLink size={9} />
+        <ExternalLink size={10} />
       </div>
       {children}
     </div>
   )
 }
 
-function ProjectPreview({ id }: { id: string }) {
-  if (id === "kiray")
-    return (
-      <div
-        className="project-preview kiray-preview"
-        aria-label="AddisKiray concept preview"
-      >
-        <div className="preview-orbit" />
-        <BrowserFrame url="addiskiray.pro.et">
-          <div className="kiray-nav">
-            <b>
-              <House size={13} /> AddisKiray
-            </b>
-            <span>Explore properties　 How it works</span>
-            <span className="mini-button">
-              Get started <ArrowUpRight size={8} />
-            </span>
-          </div>
-          <div className="kiray-content">
-            <div>
-              <span className="mini-eyebrow">
-                YOUR NEXT CHAPTER STARTS HERE
-              </span>
-              <h3>
-                Great spaces.
-                <br />
-                <em>Better living.</em>
-              </h3>
-              <p>Discover a place that feels like you.</p>
-              <div className="mini-search">
-                <MapPin size={9} /> Where do you want to live?
-                <span>
-                  <ArrowRight size={10} />
-                </span>
-              </div>
-              <div className="mini-trust">
-                <House size={10} /> A smarter way to find your home.
-              </div>
-            </div>
-            <div className="property-photo">
-              <img
-                src="/images/property.jpg"
-                alt="Modern home used in a conceptual project preview"
-                loading="lazy"
-              />
-              <span className="property-chip">
-                <i /> Find your perfect place
-              </span>
-              <div className="property-info">
-                <span>Designed for the way you live</span>
-                <b>A space. A fresh start.</b>
-              </div>
-            </div>
-          </div>
-        </BrowserFrame>
-        <span className="preview-caption">INTERFACE CONCEPT</span>
-      </div>
-    )
-  if (id === "mwu")
-    return (
-      <div
-        className="project-preview mwu-preview"
-        aria-label="MWU clearance dashboard concept preview"
-      >
-        <BrowserFrame url="mwu.pro.et">
-          <div className="dashboard-mock">
-            <div className="mock-sidebar">
-              <div className="university-mark">
-                <GraduationCap size={18} />
-                <b>
-                  MWU<span>Digital Clearance</span>
-                </b>
-              </div>
-              <span className="mock-side-label">WORKSPACE</span>
-              <span className="side-active">
-                <Layers3 size={10} /> Overview
-              </span>
-              <span>
-                <FileText size={10} /> My clearance
-              </span>
-              <span>
-                <Award size={10} /> Certificates
-              </span>
-              <span>
-                <Mail size={10} /> Messages
-              </span>
-              <div className="side-bottom">
-                <span className="mini-avatar">AA</span> Abdisa Awel
-              </div>
-            </div>
-            <div className="mock-dashboard">
-              <div className="mock-topbar">
-                Student dashboard<span className="mini-avatar">AA</span>
-              </div>
-              <span className="mini-eyebrow">YOUR NEXT CHAPTER</span>
-              <h3>Clearance, made simple.</h3>
-              <p>One place. Every step. A clear path forward.</p>
-              <div className="dashboard-stats">
-                <div>
-                  <FileText size={13} />
-                  <span>Departments</span>
-                  <b>06</b>
-                </div>
-                <div>
-                  <CheckCheck size={13} />
-                  <span>Approved</span>
-                  <b>
-                    05 <small>/ 06</small>
-                  </b>
-                </div>
-                <div>
-                  <Award size={13} />
-                  <span>Status</span>
-                  <b className="status-text">In progress</b>
-                </div>
-              </div>
-              <div className="mock-progress">
-                <b>
-                  Clearance progress <span>83%</span>
-                </b>
-                <div>
-                  <i />
-                </div>
-                <span>Almost there. One more step to go.</span>
-              </div>
-              <div className="mock-department">
-                <span>
-                  <Check size={9} /> University Library
-                </span>
-                <span>
-                  Approved <Check size={8} />
-                </span>
-              </div>
-            </div>
-          </div>
-        </BrowserFrame>
-        <span className="preview-caption">INTERFACE CONCEPT</span>
-      </div>
-    )
-  if (id === "ctc")
-    return (
-      <div
-        className="project-preview ctc-preview"
-        aria-label="CTC learning platform concept preview"
-      >
-        <BrowserFrame url="ctc2026.codes">
-          <div className="ctc-nav">
-            <b>
-              <Code2 size={14} /> CTC<span>learn.</span>
-            </b>
-            <span>Explore　 My learning　 Community</span>
-            <span className="mini-avatar">AA</span>
-          </div>
-          <div className="ctc-content">
-            <div className="ctc-welcome">
-              <span className="mini-eyebrow">KEEP YOUR CURIOSITY ALIVE</span>
-              <h3>
-                Your next skill.
-                <br />
-                Your next possibility.
-              </h3>
-              <p>Learn by doing. Build with a community.</p>
-              <span className="ctc-mini-button">
-                Explore courses <ArrowRight size={9} />
-              </span>
-              <div className="ctc-code">
-                <Code2 size={50} />
-                <span>const future = await build();</span>
-              </div>
-            </div>
-            <div className="ctc-courses">
-              <div>
-                <span className="course-icon react-mini">
-                  <Atom size={19} />
-                </span>
-                <b>Modern React</b>
-                <span>Build real-world interfaces</span>
-                <i />
-              </div>
-              <div>
-                <span className="course-icon node-mini">
-                  <Server size={17} />
-                </span>
-                <b>Backend with Node.js</b>
-                <span>From API to production</span>
-                <i />
-              </div>
-              <div>
-                <span className="course-icon ts-mini">TS</span>
-                <b>Practical TypeScript</b>
-                <span>Write code with confidence</span>
-                <i />
-              </div>
-            </div>
-          </div>
-        </BrowserFrame>
-        <span className="preview-caption">INTERFACE CONCEPT</span>
-      </div>
-    )
+type ProjectItem = (typeof projects)[number]
+
+function ProjectPreview({ project }: { project: ProjectItem }) {
   return (
     <div
-      className="project-preview hotel-preview"
-      aria-label="Asella Ras Hotel concept preview"
+      className={`project-preview ${project.id}-preview`}
+      aria-label={`${project.name} live application screenshot preview`}
     >
-      <BrowserFrame url="rashotel.pro.et">
-        <div className="hotel-site">
+      <div className="preview-ambient-glow" />
+      <BrowserFrame url={project.url}>
+        <div className="screenshot-frame">
           <img
-            src="/images/resort.jpg"
-            alt="Resort photography used in a conceptual project preview"
+            src={project.image}
+            alt={`${project.name} live application interface screenshot`}
             loading="lazy"
+            className="project-screenshot-img"
           />
-          <div className="hotel-overlay" />
-          <div className="hotel-nav">
-            <b>
-              RAS<span>HOTEL & RESORT</span>
-            </b>
-            <span>Our story　 Rooms　 Experiences</span>
-            <span className="hotel-book">Reserve a stay</span>
-          </div>
-          <div className="hotel-copy">
-            <span>A STAY TO REMEMBER</span>
-            <h3>
-              Some places stay
-              <br />
-              with you.
-            </h3>
-            <p>Rest. Explore. Feel at home in Asella.</p>
-            <span className="hotel-explore">
-              Discover your stay <ArrowUpRight size={10} />
-            </span>
-          </div>
-          <div className="hotel-booking">
-            <span>
-              CHECK IN<b>Select date</b>
-            </span>
-            <span>
-              CHECK OUT<b>Select date</b>
-            </span>
-            <span>
-              GUESTS<b>2 adults</b>
-            </span>
-            <strong>
-              Find your room <ArrowRight size={9} />
-            </strong>
-          </div>
+          <div className="screenshot-overlay" />
         </div>
       </BrowserFrame>
-      <span className="preview-caption">INTERFACE CONCEPT</span>
+      <span className="preview-caption">LIVE APPLICATION PREVIEW</span>
     </div>
   )
 }
@@ -1054,7 +861,7 @@ export default function App() {
                       rel="noreferrer"
                       aria-label={`Visit ${project.name} live website`}
                     >
-                      <ProjectPreview id={project.id} />
+                      <ProjectPreview project={project} />
                       <span className="project-visit">
                         <ArrowUpRight size={21} />
                       </span>

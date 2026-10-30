@@ -245,10 +245,10 @@ export function AnimatedHeadline() {
       </h1>
 
       <div className="hero-dynamic-role" aria-live="polite">
-        <span className="role-sparkle">
+        {/* <span className="role-sparkle">
           <Sparkles size={13} />
         </span>
-        <span className="role-caption">ARCHITECTING</span>
+        <span className="role-caption">ARCHITECTING</span> */}
         <div className="role-cycler-viewport">
           <AnimatePresence mode="wait">
             <motion.span
@@ -420,16 +420,7 @@ export function PortraitMotion({ children }: { children: ReactNode }) {
         className="chip-top-left"
         delay={0}
       />
-      <FloatingChip
-        text="Google Gemini 2.0"
-        className="chip-top-right"
-        delay={1.2}
-      />
-      <FloatingChip
-        text="SHA-256 Verified"
-        className="chip-bottom-left"
-        delay={2.4}
-      />
+    
       {children}
     </motion.div>
   )
@@ -566,8 +557,8 @@ export function ProjectFilters({
   onSelect: (val: string) => void
 }) {
   const categories = [
-    { id: "All projects", count: "04" },
-    { id: "Full-stack", count: "03" },
+    { id: "All projects", count: "06" },
+    { id: "Full-stack", count: "05" },
     { id: "Frontend", count: "01" },
   ]
 
