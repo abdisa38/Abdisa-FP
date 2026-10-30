@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react"
-import { AnimatePresence } from "motion/react"
+import { AnimatePresence, motion } from "motion/react"
 import {
   AnimatedHeadline,
   AnimatedNumber,
@@ -9,6 +9,7 @@ import {
   PortraitMotion,
   ProjectFilters,
   ProjectMotionCard,
+  SectionHUD,
   TechMarquee,
 } from "./components/PortfolioMotion"
 import {
@@ -857,17 +858,35 @@ export default function App() {
             id="main-navigation"
             aria-label="Main navigation"
           >
-            {navigation.map((item) => (
-              <a
-                key={item.id}
-                href={`#${item.id}`}
-                className={active === item.id ? "active" : ""}
-                aria-current={active === item.id ? "location" : undefined}
-                onClick={() => setMenuOpen(false)}
-              >
-                {item.label}
-              </a>
-            ))}
+            {navigation.map((item) => {
+              const isActive = active === item.id
+              return (
+                <a
+                  key={item.id}
+                  href={`#${item.id}`}
+                  className={`nav-link ${isActive ? "active" : ""}`}
+                  aria-current={isActive ? "location" : undefined}
+                  onClick={(e) => {
+                    e.preventDefault()
+                    setMenuOpen(false)
+                    setActive(item.id)
+                    const target = document.getElementById(item.id)
+                    if (target) {
+                      target.scrollIntoView({ behavior: "smooth" })
+                    }
+                  }}
+                >
+                  {isActive && (
+                    <motion.span
+                      layoutId="navActivePill"
+                      className="nav-active-capsule"
+                      transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                    />
+                  )}
+                  <span className="nav-link-text">{item.label}</span>
+                </a>
+              )
+            })}
             <a
               className="mobile-contact"
               href="#contact"
@@ -895,6 +914,7 @@ export default function App() {
       </header>
 
       <main id="main">
+        <SectionHUD active={active} />
         <section className="hero container" id="home">
           <div className="hero-main">
             <div className="hero-copy">

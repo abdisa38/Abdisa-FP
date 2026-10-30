@@ -34,10 +34,12 @@
 .brand-mark { width: 34px; height: 34px; color: var(--accent); transition: transform .3s; }
 .brand:hover .brand-mark { transform: rotate(-8deg); }
 .brand-dot { color: var(--accent); }
-.desktop-nav { display: flex; align-items: center; gap: 31px; padding-left: 30px; }
-.desktop-nav > a { position: relative; font-size: 13px; font-weight: 500; color: #a4a69e; transition: color .2s; padding-block: 10px; }
-.desktop-nav > a:hover, .desktop-nav > a.active { color: var(--color-foreground); }
-.desktop-nav > a.active::after { content: ''; position: absolute; left: 50%; bottom: 0; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+.desktop-nav { display: flex; align-items: center; gap: 8px; padding-left: 20px; }
+.desktop-nav .nav-link { position: relative; font-size: 13px; font-weight: 500; color: #a4a69e; transition: color .25s; padding: 7px 14px; border-radius: 999px; text-decoration: none; }
+.desktop-nav .nav-link:hover { color: var(--color-foreground); }
+.desktop-nav .nav-link.active { color: #eff5ea; font-weight: 600; }
+.nav-active-capsule { position: absolute; inset: 0; background: rgba(194, 242, 119, 0.12); border: 1px solid rgba(194, 242, 119, 0.32); border-radius: 999px; box-shadow: 0 0 16px rgba(194, 242, 119, 0.18); z-index: 0; }
+.nav-link-text { position: relative; z-index: 1; }
 .button { display: inline-flex; justify-content: center; align-items: center; gap: 12px; font-size: 12px; font-weight: 600; padding: 13px 19px; min-height: 44px; border: 1px solid transparent; border-radius: 5px; transition: background .2s, border-color .2s, transform .2s, color .2s; white-space: nowrap; }
 .button svg, .text-link svg, .project-links svg:last-child { transition: transform .25s; }
 .button:hover svg:last-child, .text-link:hover svg:last-child, .project-links a:hover svg:last-child { transform: translate(2px, -2px); }

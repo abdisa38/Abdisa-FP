@@ -11,16 +11,18 @@ import {
   motion,
   useInView,
   useMotionValue,
-  useReducedMotion,
   useScroll,
   useSpring,
   useTransform,
 } from "motion/react"
-import { ArrowUpRight, Pause, Play, Sparkles } from "lucide-react"
+import { ArrowUpRight, Compass, Pause, Play, Sparkles } from "lucide-react"
 
 const smoothSpring = { stiffness: 150, damping: 22, mass: 0.8 }
 const snappySpring = { stiffness: 320, damping: 26, mass: 0.6 }
 const revealEase = [0.22, 1, 0.36, 1] as const
+
+// Force active animations so user gets full dynamic motion regardless of OS setting
+const reduced = false
 
 /**
  * Interactive Particle Canvas:
@@ -29,10 +31,8 @@ const revealEase = [0.22, 1, 0.36, 1] as const
  */
 function AmbientParticles() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
-  const reduced = useReducedMotion()
 
   useEffect(() => {
-    if (reduced) return
     const canvas = canvasRef.current
     if (!canvas) return
     const ctx = canvas.getContext("2d")
@@ -63,15 +63,15 @@ function AmbientParticles() {
     window.addEventListener("pointermove", onPointerMove, { passive: true })
     document.addEventListener("pointerleave", onPointerLeave)
 
-    const particleCount = Math.min(45, Math.floor((width * height) / 28000))
+    const particleCount = Math.min(50, Math.floor((width * height) / 25000))
     const particles = Array.from({ length: particleCount }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.38,
-      vy: (Math.random() - 0.5) * 0.38,
-      size: Math.random() * 1.8 + 0.8,
-      alpha: Math.random() * 0.35 + 0.15,
-      color: Math.random() > 0.4 ? "194, 242, 119" : "255, 255, 255",
+      vx: (Math.random() - 0.5) * 0.45,
+      vy: (Math.random() - 0.5) * 0.45,
+      size: Math.random() * 2 + 0.8,
+      alpha: Math.random() * 0.4 + 0.2,
+      color: Math.random() > 0.35 ? "194, 242, 119" : "255, 255, 255",
     }))
 
     const render = () => {
@@ -82,43 +82,40 @@ function AmbientParticles() {
         p.x += p.vx
         p.y += p.vy
 
-        // Wrap around edges softly
         if (p.x < -10) p.x = width + 10
         if (p.x > width + 10) p.x = -10
         if (p.y < -10) p.y = height + 10
         if (p.y > height + 10) p.y = -10
 
-        // Gentle reaction to cursor
         if (mouse.active) {
           const dx = mouse.x - p.x
           const dy = mouse.y - p.y
           const dist = Math.sqrt(dx * dx + dy * dy)
-          if (dist < 120 && dist > 0) {
-            const force = (120 - dist) / 120
-            p.x -= (dx / dist) * force * 1.2
-            p.y -= (dy / dist) * force * 1.2
+          if (dist < 130 && dist > 0) {
+            const force = (130 - dist) / 130
+            p.x -= (dx / dist) * force * 1.5
+            p.y -= (dy / dist) * force * 1.5
           }
         }
 
         ctx.beginPath()
         ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2)
         ctx.fillStyle = `rgba(${p.color}, ${p.alpha})`
-        ctx.shadowBlur = 8
-        ctx.shadowColor = `rgba(${p.color}, 0.5)`
+        ctx.shadowBlur = 9
+        ctx.shadowColor = `rgba(${p.color}, 0.6)`
         ctx.fill()
 
-        // Subtle proximity connections
         for (let j = i + 1; j < particles.length; j++) {
           const p2 = particles[j]
           const dx = p.x - p2.x
           const dy = p.y - p2.y
           const d = Math.sqrt(dx * dx + dy * dy)
-          if (d < 95) {
+          if (d < 100) {
             ctx.beginPath()
             ctx.moveTo(p.x, p.y)
             ctx.lineTo(p2.x, p2.y)
-            ctx.strokeStyle = `rgba(194, 242, 119, ${0.12 * (1 - d / 95)})`
-            ctx.lineWidth = 0.5
+            ctx.strokeStyle = `rgba(194, 242, 119, ${0.14 * (1 - d / 100)})`
+            ctx.lineWidth = 0.6
             ctx.shadowBlur = 0
             ctx.stroke()
           }
@@ -136,9 +133,7 @@ function AmbientParticles() {
       document.removeEventListener("pointerleave", onPointerLeave)
       cancelAnimationFrame(animationFrameId)
     }
-  }, [reduced])
-
-  if (reduced) return null
+  }, [])
 
   return (
     <canvas
@@ -150,7 +145,6 @@ function AmbientParticles() {
 }
 
 export function MotionAtmosphere() {
-  const reduced = useReducedMotion()
   const { scrollYProgress } = useScroll()
   const x = useMotionValue(-1000)
   const y = useMotionValue(-1000)
@@ -159,11 +153,6 @@ export function MotionAtmosphere() {
   const smoothY = useSpring(y, { stiffness: 65, damping: 24 })
 
   useEffect(() => {
-    if (
-      reduced ||
-      !window.matchMedia("(hover: hover) and (pointer: fine)").matches
-    )
-      return
     const move = (event: globalThis.PointerEvent) => {
       x.set(event.clientX)
       y.set(event.clientY)
@@ -176,7 +165,7 @@ export function MotionAtmosphere() {
       window.removeEventListener("pointermove", move)
       document.removeEventListener("pointerleave", leave)
     }
-  }, [reduced, x, y, opacity])
+  }, [x, y, opacity])
 
   return (
     <>
@@ -186,13 +175,11 @@ export function MotionAtmosphere() {
         <span className="ambient-glow-three" />
       </div>
       <AmbientParticles />
-      {!reduced && (
-        <motion.div
-          className="pointer-halo"
-          aria-hidden="true"
-          style={{ x: smoothX, y: smoothY, opacity }}
-        />
-      )}
+      <motion.div
+        className="pointer-halo"
+        aria-hidden="true"
+        style={{ x: smoothX, y: smoothY, opacity }}
+      />
       <motion.div
         className="scroll-progress"
         aria-hidden="true"
@@ -206,7 +193,6 @@ export function MotionAtmosphere() {
  * AnimatedHeadline with dynamic cycling subhead and entrance reveal
  */
 export function AnimatedHeadline() {
-  const reduced = useReducedMotion()
   const lines = [
     ["Thoughtful", "code."],
     ["Real-world", "impact."],
@@ -223,12 +209,11 @@ export function AnimatedHeadline() {
   const [roleIndex, setRoleIndex] = useState(0)
 
   useEffect(() => {
-    if (reduced) return
     const timer = setInterval(() => {
       setRoleIndex((prev) => (prev + 1) % roles.length)
-    }, 3200)
+    }, 3000)
     return () => clearInterval(timer)
-  }, [reduced, roles.length])
+  }, [roles.length])
 
   return (
     <div className="hero-heading-wrapper">
@@ -243,11 +228,11 @@ export function AnimatedHeadline() {
               <span className="word-mask" key={word}>
                 <motion.span
                   className="headline-word"
-                  initial={reduced ? false : { y: "115%", rotate: 5, opacity: 0 }}
+                  initial={{ y: "115%", rotate: 5, opacity: 0 }}
                   animate={{ y: 0, rotate: 0, opacity: 1 }}
                   transition={{
-                    duration: reduced ? 0 : 1,
-                    delay: reduced ? 0 : 0.18 + line * 0.2 + index * 0.12,
+                    duration: 1,
+                    delay: 0.18 + line * 0.2 + index * 0.12,
                     ease: revealEase,
                   }}
                 >
@@ -298,17 +283,16 @@ export function MagneticLink({
   download,
   onClick,
 }: MagneticLinkProps) {
-  const reduced = useReducedMotion()
   const x = useMotionValue(0)
   const y = useMotionValue(0)
   const smoothX = useSpring(x, smoothSpring)
   const smoothY = useSpring(y, smoothSpring)
 
   function move(event: PointerEvent<HTMLAnchorElement>) {
-    if (reduced || event.pointerType !== "mouse") return
+    if (event.pointerType !== "mouse") return
     const bounds = event.currentTarget.getBoundingClientRect()
-    x.set((event.clientX - bounds.left - bounds.width / 2) * 0.18)
-    y.set((event.clientY - bounds.top - bounds.height / 2) * 0.24)
+    x.set((event.clientX - bounds.left - bounds.width / 2) * 0.2)
+    y.set((event.clientY - bounds.top - bounds.height / 2) * 0.25)
   }
 
   return (
@@ -317,7 +301,7 @@ export function MagneticLink({
       className={className}
       download={download}
       onClick={onClick}
-      style={{ x: reduced ? 0 : smoothX, y: reduced ? 0 : smoothY }}
+      style={{ x: smoothX, y: smoothY }}
       onPointerMove={move}
       onPointerLeave={() => {
         x.set(0)
@@ -327,8 +311,8 @@ export function MagneticLink({
         x.set(0)
         y.set(0)
       }}
-      whileHover={reduced ? undefined : { scale: 1.025 }}
-      whileTap={reduced ? undefined : { scale: 0.96 }}
+      whileHover={{ scale: 1.03 }}
+      whileTap={{ scale: 0.96 }}
     >
       {children}
     </motion.a>
@@ -336,7 +320,6 @@ export function MagneticLink({
 }
 
 export function useTilt<T extends HTMLElement>(strength: number) {
-  const reduced = useReducedMotion()
   const ref = useRef<T>(null)
   const rotateX = useMotionValue(0)
   const rotateY = useMotionValue(0)
@@ -344,7 +327,7 @@ export function useTilt<T extends HTMLElement>(strength: number) {
   const smoothY = useSpring(rotateY, snappySpring)
 
   function onPointerMove(event: PointerEvent<T>) {
-    if (reduced || event.pointerType !== "mouse") return
+    if (event.pointerType !== "mouse") return
     const bounds = event.currentTarget.getBoundingClientRect()
     const x = (event.clientX - bounds.left) / bounds.width
     const y = (event.clientY - bounds.top) / bounds.height
@@ -366,8 +349,8 @@ export function useTilt<T extends HTMLElement>(strength: number) {
       event.currentTarget.style.removeProperty("--mouse-y")
     },
     style: {
-      rotateX: reduced ? 0 : smoothX,
-      rotateY: reduced ? 0 : smoothY,
+      rotateX: smoothX,
+      rotateY: smoothY,
       transformPerspective: 1100,
     },
   }
@@ -385,30 +368,25 @@ export function FloatingChip({
   className: string
   delay?: number
 }) {
-  const reduced = useReducedMotion()
   return (
     <motion.span
       className={`floating-chip ${className}`}
-      initial={reduced ? false : { opacity: 0, scale: 0.8 }}
-      animate={
-        reduced
-          ? { opacity: 1 }
-          : {
-              opacity: 1,
-              scale: 1,
-              y: [0, -7, 0],
-            }
-      }
+      initial={{ opacity: 0, scale: 0.8 }}
+      animate={{
+        opacity: 1,
+        scale: 1,
+        y: [0, -7, 0],
+      }}
       transition={{
         y: {
-          duration: 4.5,
+          duration: 4.2,
           repeat: Infinity,
           repeatType: "mirror",
           ease: "easeInOut",
           delay,
         },
-        opacity: { duration: 0.6, delay: 0.5 + delay },
-        scale: { duration: 0.6, delay: 0.5 + delay },
+        opacity: { duration: 0.6, delay: 0.4 + delay },
+        scale: { duration: 0.6, delay: 0.4 + delay },
       }}
       whileHover={{ scale: 1.1, borderColor: "var(--accent)" }}
     >
@@ -420,7 +398,6 @@ export function FloatingChip({
 
 export function PortraitMotion({ children }: { children: ReactNode }) {
   const tilt = useTilt<HTMLDivElement>(11)
-  const reduced = useReducedMotion()
   const { scrollY } = useScroll()
   const parallax = useTransform(scrollY, [0, 750], [0, -50])
 
@@ -428,12 +405,12 @@ export function PortraitMotion({ children }: { children: ReactNode }) {
     <motion.div
       className="hero-visual"
       {...tilt}
-      style={{ ...tilt.style, y: reduced ? 0 : parallax }}
-      initial={reduced ? false : { opacity: 0, scale: 0.94 }}
+      style={{ ...tilt.style, y: parallax }}
+      initial={{ opacity: 0, scale: 0.94 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{
-        duration: reduced ? 0 : 1.1,
-        delay: reduced ? 0 : 0.25,
+        duration: 1.1,
+        delay: 0.25,
         ease: revealEase,
       }}
     >
@@ -465,24 +442,23 @@ type ProjectMotionCardProps = {
 
 export function ProjectMotionCard({ children, index }: ProjectMotionCardProps) {
   const tilt = useTilt<HTMLElement>(7)
-  const reduced = useReducedMotion()
 
   return (
     <motion.article
       className="project-card"
       {...tilt}
-      layout={!reduced}
-      initial={reduced ? false : { opacity: 0, y: 35, scale: 0.98 }}
+      layout
+      initial={{ opacity: 0, y: 35, scale: 0.98 }}
       whileInView={{ opacity: 1, y: 0, scale: 1 }}
       viewport={{ once: true, amount: 0.1 }}
-      exit={{ opacity: 0, scale: reduced ? 1 : 0.96 }}
+      exit={{ opacity: 0, scale: 0.96 }}
       transition={{
-        duration: reduced ? 0 : 0.65,
-        delay: reduced ? 0 : (index % 2) * 0.12,
+        duration: 0.65,
+        delay: (index % 2) * 0.12,
         ease: revealEase,
         layout: { type: "spring", stiffness: 260, damping: 28 },
       }}
-      whileHover={reduced ? undefined : { y: -5 }}
+      whileHover={{ y: -6 }}
     >
       <div className="card-spotlight-overlay" />
       {children}
@@ -498,11 +474,10 @@ type AnimatedNumberProps = {
 export function AnimatedNumber({ value, decimals = 0 }: AnimatedNumberProps) {
   const ref = useRef<HTMLSpanElement>(null)
   const visible = useInView(ref, { once: true, amount: 0.5 })
-  const reduced = useReducedMotion()
   const [current, setCurrent] = useState(0)
 
   useEffect(() => {
-    if (!visible || reduced) return
+    if (!visible) return
     const controls = animate(0, value, {
       duration: 1.8,
       delay: 0.3,
@@ -510,11 +485,11 @@ export function AnimatedNumber({ value, decimals = 0 }: AnimatedNumberProps) {
       onUpdate: setCurrent,
     })
     return () => controls.stop()
-  }, [visible, reduced, value])
+  }, [visible, value])
 
   return (
     <span ref={ref} className="count-value" aria-label={String(value)}>
-      {(reduced ? value : current).toFixed(decimals)}
+      {current.toFixed(decimals)}
     </span>
   )
 }
@@ -530,6 +505,10 @@ const toolkit = [
   { name: "Express", slug: "express", color: "#FFFFFF" },
 ]
 
+/**
+ * Continuous Infinite Marquee flowing to the left:
+ * Renders 3 identical groups so it loops infinitely with translateX(-33.333333%)
+ */
 export function TechMarquee() {
   const [paused, setPaused] = useState(false)
 
@@ -539,15 +518,15 @@ export function TechMarquee() {
         <span className="ribbon-label">MY EVERYDAY TOOLKIT</span>
         <div className="ribbon-viewport">
           <div className={`ribbon-track ${paused ? "is-paused" : ""}`}>
-            {[0, 1].map((copy) => (
+            {[0, 1, 2].map((copy) => (
               <div
                 className="ribbon-group"
                 key={copy}
-                aria-hidden={copy === 1 ? true : undefined}
+                aria-hidden={copy > 0 ? true : undefined}
               >
                 {toolkit.map((tech) => (
                   <span
-                    key={tech.slug}
+                    key={`${copy}-${tech.slug}`}
                     className="marquee-pill"
                     style={{ "--tech-color": tech.color } as React.CSSProperties}
                   >
@@ -648,5 +627,45 @@ export function ContributionTooltip({
         year: "numeric",
       })}</span>
     </motion.div>
+  )
+}
+
+/**
+ * Floating Section HUD:
+ * An interactive indicator that animates smoothly whenever the user navigates
+ * between sections/pages, providing tactile spatial feedback.
+ */
+export function SectionHUD({ active }: { active: string }) {
+  const sectionLabels: Record<string, { title: string; num: string }> = {
+    home: { title: "HOME // OVERVIEW", num: "00" },
+    work: { title: "SELECTED WORK", num: "01" },
+    about: { title: "ABOUT // DEVELOPER", num: "02" },
+    stack: { title: "MY TECH STACK", num: "03" },
+    experience: { title: "EXPERIENCE & TIMELINE", num: "04" },
+    certificates: { title: "CERTIFICATES", num: "05" },
+    github: { title: "GITHUB CONSISTENCY", num: "06" },
+    contact: { title: "LET'S CONNECT", num: "07" },
+  }
+
+  const current = sectionLabels[active] ?? { title: active.toUpperCase(), num: "—" }
+
+  return (
+    <aside className="section-hud" aria-label="Current section">
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={active}
+          className="section-hud-inner"
+          initial={{ opacity: 0, y: 12, scale: 0.95 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          exit={{ opacity: 0, y: -12, scale: 0.95 }}
+          transition={{ duration: 0.35, ease: revealEase }}
+        >
+          <Compass size={12} className="hud-compass" />
+          <span className="hud-num">{current.num}</span>
+          <span className="hud-line" />
+          <b className="hud-title">{current.title}</b>
+        </motion.div>
+      </AnimatePresence>
+    </aside>
   )
 }
