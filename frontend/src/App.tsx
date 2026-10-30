@@ -170,19 +170,7 @@ const projects = [
     image: "/images/Addis Kiray.jpg",
     url: "addiskiray.pro.et",
   },
-  {
-    id: "odaroba",
-    name: "Oda Roba General Hospital",
-    type: "Full-stack",
-    category: "HEALTHCARE MANAGEMENT SYSTEM",
-    description:
-      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
-    live: "https://odarobahospital.pro.et/",
-    repo: "oda-roba-hospital",
-    image: "/images/oda roba hospital.jpg",
-    url: "odaroba.pro.et",
-  },
+
   {
     id: "ilillii",
     name: "Ilillii Bar & Restaurant",
@@ -195,6 +183,19 @@ const projects = [
     repo: "Ilillii-bar-and-restaurant",
     image: "/images/ililli restaurant.jpg",
     url: "ilillii.pro.et",
+  },
+    {
+    id: "odaroba",
+    name: "Oda Roba General Hospital",
+    type: "Full-stack",
+    category: "HEALTHCARE MANAGEMENT SYSTEM",
+    description:
+      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
+    live: "https://odarobahospital.pro.et/",
+    repo: "Oda-Roba-general-Hospital-ms",
+    image: "/images/oda roba hospital.jpg",
+    url: "odaroba.pro.et",
   },
   {
     id: "hotel",
@@ -730,7 +731,7 @@ export default function App() {
                 <span className="availability-line" />
               </div>
               <p className="hero-intro">
-                Hi, I’m Abdisa Awel <span className="intro-line" />
+                Hi, I'm Abdisa Awel <span className="intro-line" />
               </p>
               <AnimatedHeadline />
               <p className="hero-description">

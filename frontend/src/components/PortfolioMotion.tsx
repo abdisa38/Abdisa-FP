@@ -198,23 +198,6 @@ export function AnimatedHeadline() {
     ["Real-world", "impact."],
   ]
 
-  const roles = [
-    "Full-Stack Software Engineer",
-    "Next.js & React 19 Architect",
-    "AI Systems & Gemini Integration",
-    "Enterprise Digital Systems",
-    "Software Leader @ CTC Club",
-  ]
-
-  const [roleIndex, setRoleIndex] = useState(0)
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setRoleIndex((prev) => (prev + 1) % roles.length)
-    }, 3000)
-    return () => clearInterval(timer)
-  }, [roles.length])
-
   return (
     <div className="hero-heading-wrapper">
       <h1 aria-label="Thoughtful code. Real-world impact.">
@@ -243,27 +226,6 @@ export function AnimatedHeadline() {
           </span>
         ))}
       </h1>
-
-      <div className="hero-dynamic-role" aria-live="polite">
-        {/* <span className="role-sparkle">
-          <Sparkles size={13} />
-        </span>
-        <span className="role-caption">ARCHITECTING</span> */}
-        <div className="role-cycler-viewport">
-          <AnimatePresence mode="wait">
-            <motion.span
-              key={roles[roleIndex]}
-              className="role-cycler-text"
-              initial={{ y: 16, opacity: 0, filter: "blur(4px)" }}
-              animate={{ y: 0, opacity: 1, filter: "blur(0px)" }}
-              exit={{ y: -16, opacity: 0, filter: "blur(4px)" }}
-              transition={{ duration: 0.45, ease: revealEase }}
-            >
-              {roles[roleIndex]}
-            </motion.span>
-          </AnimatePresence>
-        </div>
-      </div>
     </div>
   )
 }
