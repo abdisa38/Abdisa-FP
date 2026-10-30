@@ -141,7 +141,7 @@ const projects = [
     tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
     live: "https://www.ctc2026.codes/",
     repo: "CTC-Club1",
-    image: "/images/ctc learning platform.jpg",
+    image: "/images/ctc-learning-platform.jpg",
     url: "ctc2026.codes",
   },
   {
@@ -154,7 +154,7 @@ const projects = [
     tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
     live: "https://mwu.pro.et",
     repo: "mwuu-cms-web-based",
-    image: "/images/mwu cms.jpg",
+    image: "/images/mwu-cms.jpg",
     url: "mwu.pro.et",
   },
   {
@@ -167,10 +167,22 @@ const projects = [
     tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Gemini 2.0 AI"],
     live: "https://addiskiray.pro.et/",
     repo: "KirayAddis",
-    image: "/images/Addis Kiray.jpg",
+    image: "/images/addis-kiray.jpg",
     url: "addiskiray.pro.et",
   },
-
+  {
+    id: "odaroba",
+    name: "Oda Roba General Hospital",
+    type: "Full-stack",
+    category: "HEALTHCARE MANAGEMENT SYSTEM",
+    description:
+      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
+    live: "https://odarobahospital.pro.et/",
+    repo: "Oda-Roba-general-Hospital-ms",
+    image: "/images/oda-roba-hospital.jpg",
+    url: "odaroba.pro.et",
+  },
   {
     id: "ilillii",
     name: "Ilillii Bar & Restaurant",
@@ -181,21 +193,8 @@ const projects = [
     tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
     live: "https://ilillii-restauarant.pro.et/",
     repo: "Ilillii-bar-and-restaurant",
-    image: "/images/ililli restaurant.jpg",
+    image: "/images/ililli-restaurant.jpg",
     url: "ilillii.pro.et",
-  },
-    {
-    id: "odaroba",
-    name: "Oda Roba General Hospital",
-    type: "Full-stack",
-    category: "HEALTHCARE MANAGEMENT SYSTEM",
-    description:
-      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
-    live: "https://odarobahospital.pro.et/",
-    repo: "Oda-Roba-general-Hospital-ms",
-    image: "/images/oda roba hospital.jpg",
-    url: "odaroba.pro.et",
   },
   {
     id: "hotel",
@@ -207,7 +206,7 @@ const projects = [
     tags: ["Next.js", "Tailwind CSS", "Framer Motion", "Swiper.js"],
     live: "https://rashotel.pro.et",
     repo: "Ras-hotel",
-    image: "/images/ras hotel.jpg",
+    image: "/images/ras-hotel.jpg",
     url: "rashotel.pro.et",
   },
 ]
