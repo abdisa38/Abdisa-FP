@@ -763,14 +763,14 @@ export default function App() {
                 </div>
                 <div>
                   <b>
-                    <AnimatedNumber value={90} />
+                    <AnimatedNumber value={100} />
                     <span>+</span>
                   </b>
                   <span>Public repositories</span>
                 </div>
                 <div>
                   <b>
-                    <AnimatedNumber value={2.5} decimals={1} />k<span>+</span>
+                    <AnimatedNumber value={2.7} decimals={1} />k<span>+</span>
                   </b>
                   <span>GitHub commits</span>
                 </div>
@@ -1233,12 +1233,12 @@ export default function App() {
           <div className="github-bottom-stats reveal">
             <div>
               <Code2 size={19} />
-              <b>90+</b>
+              <b>100+</b>
               <span>Public repositories</span>
             </div>
             <div>
               <Github size={19} />
-              <b>2,500+</b>
+              <b>2,700+</b>
               <span>Lifetime commits</span>
             </div>
             <div>
