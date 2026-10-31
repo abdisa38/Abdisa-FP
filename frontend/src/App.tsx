@@ -170,19 +170,7 @@ const projects = [
     image: "/images/addis-kiray.jpg",
     url: "addiskiray.pro.et",
   },
-  {
-    id: "odaroba",
-    name: "Oda Roba General Hospital",
-    type: "Full-stack",
-    category: "HEALTHCARE MANAGEMENT SYSTEM",
-    description:
-      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
-    live: "https://odarobahospital.pro.et/",
-    repo: "Oda-Roba-general-Hospital-ms",
-    image: "/images/oda-roba-hospital.jpg",
-    url: "odaroba.pro.et",
-  },
+ 
   {
     id: "ilillii",
     name: "Ilillii Bar & Restaurant",
@@ -196,6 +184,7 @@ const projects = [
     image: "/images/ililli-restaurant.jpg",
     url: "ilillii.pro.et",
   },
+
   {
     id: "hotel",
     name: "Asella Ras Hotel & Resort",
@@ -209,6 +198,20 @@ const projects = [
     image: "/images/ras-hotel.jpg",
     url: "rashotel.pro.et",
   },
+     {
+    id: "odaroba",
+    name: "Oda Roba General Hospital",
+    type: "Full-stack",
+    category: "HEALTHCARE MANAGEMENT SYSTEM",
+    description:
+      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
+    live: "https://odarobahospital.pro.et/",
+    repo: "Oda-Roba-general-Hospital-ms",
+    image: "/images/oda-roba-hospital.jpg",
+    url: "odaroba.pro.et",
+  },
+
 ]
 
 type BrowserFrameProps = {
