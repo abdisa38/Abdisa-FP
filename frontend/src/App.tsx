@@ -1233,7 +1233,7 @@ export default function App() {
           <div className="github-bottom-stats reveal">
             <div>
               <Code2 size={19} />
-              <b>100+</b>
+              <b>87+</b>
               <span>Public repositories</span>
             </div>
             <div>
