@@ -194,19 +194,7 @@ const projects = [
     image: "/images/ctc-learning-platform.jpg",
     url: "ctc2026.codes",
   },
-  {
-    id: "mwu",
-    name: "MWU Digital Clearance",
-    type: "Full-stack",
-    category: "ENTERPRISE UNIVERSITY PLATFORM",
-    description:
-      "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
-    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
-    live: "https://mwu.pro.et",
-    repo: "mwuu-cms-web-based",
-    image: "/images/mwu-cms.jpg",
-    url: "mwu.pro.et",
-  },
+ 
   {
     id: "kiray",
     name: "AddisKiray",
@@ -219,6 +207,19 @@ const projects = [
     repo: "KirayAddis",
     image: "/images/addis-kiray.jpg",
     url: "addiskiray.pro.et",
+  },
+   {
+    id: "mwu",
+    name: "MWU Digital Clearance",
+    type: "Full-stack",
+    category: "ENTERPRISE UNIVERSITY PLATFORM",
+    description:
+      "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
+    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
+    live: "https://mwu.pro.et",
+    repo: "mwuu-cms-web-based",
+    image: "/images/mwu-cms.jpg",
+    url: "mwu.pro.et",
   },
 
   {
