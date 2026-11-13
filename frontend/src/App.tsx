@@ -194,19 +194,19 @@ const projects = [
     image: "/images/ctc-learning-platform.jpg",
     url: "ctc2026.codes",
   },
-  {
-    id: "mwu",
-    name: "MWU Digital Clearance",
-    type: "Full-stack",
-    category: "ENTERPRISE UNIVERSITY PLATFORM",
-    description:
-      "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
-    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
-    live: "https://mwu.pro.et",
-    repo: "mwuu-cms-web-based",
-    image: "/images/mwu-cms.jpg",
-    url: "mwu.pro.et",
-  },
+  // {
+  //   id: "mwu",
+  //   name: "MWU Digital Clearance",
+  //   type: "Full-stack",
+  //   category: "ENTERPRISE UNIVERSITY PLATFORM",
+  //   description:
+  //     "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
+  //   tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
+  //   live: "https://mwu.pro.et",
+  //   repo: "mwuu-cms-web-based",
+  //   image: "/images/mwu-cms.jpg",
+  //   url: "mwu.pro.et",
+  // },
   {
     id: "kiray",
     name: "AddisKiray",
@@ -235,32 +235,32 @@ const projects = [
     url: "ilillii.pro.et",
   },
 
-  {
-    id: "hotel",
-    name: "Asella Ras Hotel & Resort",
-    type: "Frontend",
-    category: "HOSPITALITY EXPERIENCE",
-    description:
-      "Luxury hotel web application featuring interactive room discovery, smooth reservation booking flows, and curated regional travel showcase.",
-    tags: ["Next.js", "Tailwind CSS", "Framer Motion", "Swiper.js"],
-    live: "https://rashotel.pro.et",
-    repo: "Ras-hotel",
-    image: "/images/ras-hotel.jpg",
-    url: "rashotel.pro.et",
-  },
-  {
-    id: "odaroba",
-    name: "Oda Roba General Hospital",
-    type: "Full-stack",
-    category: "HEALTHCARE MANAGEMENT SYSTEM",
-    description:
-      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
-    live: "https://odarobahospital.pro.et/",
-    repo: "Oda-Roba-general-Hospital-ms",
-    image: "/images/oda-roba-hospital.jpg",
-    url: "odaroba.pro.et",
-  },
+  // {
+  //   id: "hotel",
+  //   name: "Asella Ras Hotel & Resort",
+  //   type: "Frontend",
+  //   category: "HOSPITALITY EXPERIENCE",
+  //   description:
+  //     "Luxury hotel web application featuring interactive room discovery, smooth reservation booking flows, and curated regional travel showcase.",
+  //   tags: ["Next.js", "Tailwind CSS", "Framer Motion", "Swiper.js"],
+  //   live: "https://rashotel.pro.et",
+  //   repo: "Ras-hotel",
+  //   image: "/images/ras-hotel.jpg",
+  //   url: "rashotel.pro.et",
+  // },
+  // {
+  //   id: "odaroba",
+  //   name: "Oda Roba General Hospital",
+  //   type: "Full-stack",
+  //   category: "HEALTHCARE MANAGEMENT SYSTEM",
+  //   description:
+  //     "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
+  //   live: "https://odarobahospital.pro.et/",
+  //   repo: "Oda-Roba-general-Hospital-ms",
+  //   image: "/images/oda-roba-hospital.jpg",
+  //   url: "odaroba.pro.et",
+  // },
 
 ]
 
