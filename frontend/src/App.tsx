@@ -131,6 +131,56 @@ function SectionHeading({
 }
 
 const projects = [
+
+  {
+    id: "doho-lodge",
+    name: "Doho Lodge and Hot Springs",
+    type: "Web / Hospitality",
+    category: "HOSPITALITY & ECO-TOURISM",
+    description:
+      "An eco-lodge and natural hot springs resort website at the northern edge of Awash National Park, Ethiopia, showcasing room bookings, wellness retreats, wildlife safaris, and local excursions.",
+    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    live: "https://doholodge.com/",
+    image: "/images/doho.jpg",
+    url: "doholodge.com",
+  },
+  {
+    id: "bale-mountains-trekking",
+    name: "Bale Mountains Trekking Tours Ethiopia",
+    type: "Web / Tourism",
+    category: "ADVENTURE TOURISM & TREKKING",
+    description:
+      "An adventure tour and trekking operator platform based in Dinsho, Ethiopia, offering guided wildlife expeditions, multi-day hikes in Bale Mountains National Park, cultural excursions, and TripAdvisor/Google-backed traveler reviews.",
+    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    live: "https://balemountainstrekking.com/",
+    image: "/images/bale.jpg",
+    url: "balemountainstrekking.com",
+  },
+  {
+    id: "salayish-ecolodge",
+    name: "Salayish Lodge and Park",
+    type: "Web / Hospitality",
+    category: "ECO-LODGE & HOSPITALITY",
+    description:
+      "A lakeside eco-lodge and nature retreat on the shores of Lake Babogaya in Bishoftu, Ethiopia, highlighting sustainable bamboo dining, handcrafted traditional Areke distillation, tranquil accommodations, and guest testimonials.",
+    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    live: "https://www.salayishecolodge.com/",
+    image: "/images/salayish.jpg",
+    url: "salayishecolodge.com",
+  },
+  {
+    id: "negash-resort",
+    name: "Negash Resort",
+    type: "Web / Hospitality",
+    category: "RESORT & WELLNESS HOSPITALITY",
+    description:
+      "A heritage wellness resort in Woliso, Ethiopia (established 1940), showcasing mineral-rich natural hot spring indoor/outdoor pools, spa services, Ethiopian cultural-themed rooms with ETB pricing, and online room reservations.",
+    tags: ["WordPress", "PHP", "HTML5", "CSS3", "JavaScript", "Booking Engine"],
+    live: "https://negashresort.com/",
+    image: "/images/negash.jpg",
+    url: "negashresort.com",
+  },
+
   {
     id: "ctc",
     name: "CTC Learning Platform",
@@ -144,73 +194,73 @@ const projects = [
     image: "/images/ctc-learning-platform.jpg",
     url: "ctc2026.codes",
   },
-  {
-    id: "mwu",
-    name: "MWU Digital Clearance",
-    type: "Full-stack",
-    category: "ENTERPRISE UNIVERSITY PLATFORM",
-    description:
-      "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
-    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
-    live: "https://mwu.pro.et",
-    repo: "mwuu-cms-web-based",
-    image: "/images/mwu-cms.jpg",
-    url: "mwu.pro.et",
-  },
-  {
-    id: "kiray",
-    name: "AddisKiray",
-    type: "Full-stack",
-    category: "AI-POWERED REAL ESTATE",
-    description:
-      "A better way to find a place to call home. Natural language AI conversational property matching using Google Gemini 2.0 and real-time chat.",
-    tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Gemini 2.0 AI"],
-    live: "https://addiskiray.pro.et/",
-    repo: "KirayAddis",
-    image: "/images/addis-kiray.jpg",
-    url: "addiskiray.pro.et",
-  },
- 
-  {
-    id: "ilillii",
-    name: "Ilillii Bar & Restaurant",
-    type: "Full-stack",
-    category: "HOSPITALITY & DINING MANAGEMENT",
-    description:
-      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://ilillii-restauarant.pro.et/",
-    repo: "Ilillii-bar-and-restaurant",
-    image: "/images/ililli-restaurant.jpg",
-    url: "ilillii.pro.et",
-  },
+  // {
+  //   id: "mwu",
+  //   name: "MWU Digital Clearance",
+  //   type: "Full-stack",
+  //   category: "ENTERPRISE UNIVERSITY PLATFORM",
+  //   description:
+  //     "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
+  //   tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
+  //   live: "https://mwu.pro.et",
+  //   repo: "mwuu-cms-web-based",
+  //   image: "/images/mwu-cms.jpg",
+  //   url: "mwu.pro.et",
+  // },
+  // {
+  //   id: "kiray",
+  //   name: "AddisKiray",
+  //   type: "Full-stack",
+  //   category: "AI-POWERED REAL ESTATE",
+  //   description:
+  //     "A better way to find a place to call home. Natural language AI conversational property matching using Google Gemini 2.0 and real-time chat.",
+  //   tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Gemini 2.0 AI"],
+  //   live: "https://addiskiray.pro.et/",
+  //   repo: "KirayAddis",
+  //   image: "/images/addis-kiray.jpg",
+  //   url: "addiskiray.pro.et",
+  // },
 
-  {
-    id: "hotel",
-    name: "Asella Ras Hotel & Resort",
-    type: "Frontend",
-    category: "HOSPITALITY EXPERIENCE",
-    description:
-      "Luxury hotel web application featuring interactive room discovery, smooth reservation booking flows, and curated regional travel showcase.",
-    tags: ["Next.js", "Tailwind CSS", "Framer Motion", "Swiper.js"],
-    live: "https://rashotel.pro.et",
-    repo: "Ras-hotel",
-    image: "/images/ras-hotel.jpg",
-    url: "rashotel.pro.et",
-  },
-     {
-    id: "odaroba",
-    name: "Oda Roba General Hospital",
-    type: "Full-stack",
-    category: "HEALTHCARE MANAGEMENT SYSTEM",
-    description:
-      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
-    live: "https://odarobahospital.pro.et/",
-    repo: "Oda-Roba-general-Hospital-ms",
-    image: "/images/oda-roba-hospital.jpg",
-    url: "odaroba.pro.et",
-  },
+  // {
+  //   id: "ilillii",
+  //   name: "Ilillii Bar & Restaurant",
+  //   type: "Full-stack",
+  //   category: "HOSPITALITY & DINING MANAGEMENT",
+  //   description:
+  //     "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+  //   live: "https://ilillii-restauarant.pro.et/",
+  //   repo: "Ilillii-bar-and-restaurant",
+  //   image: "/images/ililli-restaurant.jpg",
+  //   url: "ilillii.pro.et",
+  // },
+
+  // {
+  //   id: "hotel",
+  //   name: "Asella Ras Hotel & Resort",
+  //   type: "Frontend",
+  //   category: "HOSPITALITY EXPERIENCE",
+  //   description:
+  //     "Luxury hotel web application featuring interactive room discovery, smooth reservation booking flows, and curated regional travel showcase.",
+  //   tags: ["Next.js", "Tailwind CSS", "Framer Motion", "Swiper.js"],
+  //   live: "https://rashotel.pro.et",
+  //   repo: "Ras-hotel",
+  //   image: "/images/ras-hotel.jpg",
+  //   url: "rashotel.pro.et",
+  // },
+  //    {
+  //   id: "odaroba",
+  //   name: "Oda Roba General Hospital",
+  //   type: "Full-stack",
+  //   category: "HEALTHCARE MANAGEMENT SYSTEM",
+  //   description:
+  //     "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
+  //   live: "https://odarobahospital.pro.et/",
+  //   repo: "Oda-Roba-general-Hospital-ms",
+  //   image: "/images/oda-roba-hospital.jpg",
+  //   url: "odaroba.pro.et",
+  // },
 
 ]
 
@@ -469,9 +519,9 @@ function GithubActivity() {
                   <span key={i}>
                     {show
                       ? new Date(`${day.date}T12:00:00`).toLocaleDateString(
-                          "en-US",
-                          { month: "short" },
-                        )
+                        "en-US",
+                        { month: "short" },
+                      )
                       : ""}
                   </span>
                 )
@@ -480,42 +530,42 @@ function GithubActivity() {
             <div className="contribution-grid">
               {data
                 ? weeks.map((week, i) => (
-                    <div className="contribution-week" key={i}>
-                      {week.map((day, index) =>
-                        day ? (
-                          <span
-                            key={day.date}
-                            className={`contribution-cell level-${Math.min(4, Math.max(0, day.level))}`}
-                            onPointerEnter={(e) => {
-                              const rect = e.currentTarget.getBoundingClientRect()
-                              setHoveredCell({
-                                count: day.count,
-                                date: day.date,
-                                x: rect.left + rect.width / 2,
-                                y: rect.top,
-                              })
-                            }}
-                            onPointerLeave={() => setHoveredCell(null)}
-                          />
-                        ) : (
-                          <span
-                            className="contribution-cell empty-cell"
-                            key={`empty-${index}`}
-                          />
-                        ),
-                      )}
-                    </div>
-                  ))
-                : Array.from({ length: 53 }, (_, i) => (
-                    <div className="contribution-week" key={i}>
-                      {Array.from({ length: 7 }, (_, j) => (
+                  <div className="contribution-week" key={i}>
+                    {week.map((day, index) =>
+                      day ? (
                         <span
-                          className="contribution-cell loading-cell"
-                          key={j}
+                          key={day.date}
+                          className={`contribution-cell level-${Math.min(4, Math.max(0, day.level))}`}
+                          onPointerEnter={(e) => {
+                            const rect = e.currentTarget.getBoundingClientRect()
+                            setHoveredCell({
+                              count: day.count,
+                              date: day.date,
+                              x: rect.left + rect.width / 2,
+                              y: rect.top,
+                            })
+                          }}
+                          onPointerLeave={() => setHoveredCell(null)}
                         />
-                      ))}
-                    </div>
-                  ))}
+                      ) : (
+                        <span
+                          className="contribution-cell empty-cell"
+                          key={`empty-${index}`}
+                        />
+                      ),
+                    )}
+                  </div>
+                ))
+                : Array.from({ length: 53 }, (_, i) => (
+                  <div className="contribution-week" key={i}>
+                    {Array.from({ length: 7 }, (_, j) => (
+                      <span
+                        className="contribution-cell loading-cell"
+                        key={j}
+                      />
+                    ))}
+                  </div>
+                ))}
             </div>
             <ContributionTooltip cellData={hoveredCell} />
           </div>
