@@ -940,14 +940,14 @@ export default function App() {
                           <Globe size={14} /> Live website{" "}
                           <ArrowUpRight size={13} />
                         </a>
-                        <a
+                        {/* <a
                           href={`${github}/${project.repo}`}
                           target="_blank"
                           rel="noreferrer"
                         >
                           <Github size={14} /> Source code{" "}
                           <ArrowUpRight size={13} />
-                        </a>
+                        </a> */}
                       </div>
                     </div>
                   </ProjectMotionCard>
