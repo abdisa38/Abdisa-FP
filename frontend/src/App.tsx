@@ -139,7 +139,7 @@ const projects = [
     category: "HOSPITALITY & ECO-TOURISM",
     description:
       "An eco-lodge and natural hot springs resort website at the northern edge of Awash National Park, Ethiopia, showcasing room bookings, wellness retreats, wildlife safaris, and local excursions.",
-    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
     live: "https://doholodge.com/",
     image: "/images/dohoo.png",
     url: "doholodge.com",
@@ -151,7 +151,7 @@ const projects = [
     category: "ADVENTURE TOURISM & TREKKING",
     description:
       "An adventure tour and trekking operator platform based in Dinsho, Ethiopia, offering guided wildlife expeditions, multi-day hikes in Bale Mountains National Park, cultural excursions, and TripAdvisor/Google-backed traveler reviews.",
-    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
     live: "https://balemountainstrekking.com/",
     image: "/images/balee.png",
     url: "balemountainstrekking.com",
@@ -163,7 +163,7 @@ const projects = [
     category: "ECO-LODGE & HOSPITALITY",
     description:
       "A lakeside eco-lodge and nature retreat on the shores of Lake Babogaya in Bishoftu, Ethiopia, highlighting sustainable bamboo dining, handcrafted traditional Areke distillation, tranquil accommodations, and guest testimonials.",
-    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
     live: "https://www.salayishecolodge.com/",
     image: "/images/salayishh.png",
     url: "salayishecolodge.com",
@@ -175,7 +175,7 @@ const projects = [
     category: "RESORT & WELLNESS HOSPITALITY",
     description:
       "A heritage wellness resort in Woliso, Ethiopia (established 1940), showcasing mineral-rich natural hot spring indoor/outdoor pools, spa services, Ethiopian cultural-themed rooms with ETB pricing, and online room reservations.",
-    tags: ["WordPress", "PHP", "HTML5", "CSS3", "JavaScript", "Booking Engine"],
+    tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
     live: "https://negashresort.com/",
     image: "/images/negashh.png",
     url: "negashresort.com",
