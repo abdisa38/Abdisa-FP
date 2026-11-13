@@ -208,33 +208,33 @@ const projects = [
     image: "/images/addis-kiray.jpg",
     url: "addiskiray.pro.et",
   },
-   {
-    id: "mwu",
-    name: "MWU Digital Clearance",
-    type: "Full-stack",
-    category: "ENTERPRISE UNIVERSITY PLATFORM",
-    description:
-      "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
-    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
-    live: "https://mwu.pro.et",
-    repo: "mwuu-cms-web-based",
-    image: "/images/mwu-cms.jpg",
-    url: "mwu.pro.et",
-  },
+  //  {
+  //   id: "mwu",
+  //   name: "MWU Digital Clearance",
+  //   type: "Full-stack",
+  //   category: "ENTERPRISE UNIVERSITY PLATFORM",
+  //   description:
+  //     "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
+  //   tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
+  //   live: "https://mwu.pro.et",
+  //   repo: "mwuu-cms-web-based",
+  //   image: "/images/mwu-cms.jpg",
+  //   url: "mwu.pro.et",
+  // },
 
-  {
-    id: "ilillii",
-    name: "Ilillii Bar & Restaurant",
-    type: "Full-stack",
-    category: "HOSPITALITY & DINING MANAGEMENT",
-    description:
-      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://ilillii-restauarant.pro.et/",
-    repo: "Ilillii-bar-and-restaurant",
-    image: "/images/ililli-restaurant.jpg",
-    url: "ilillii.pro.et",
-  },
+  // {
+  //   id: "ilillii",
+  //   name: "Ilillii Bar & Restaurant",
+  //   type: "Full-stack",
+  //   category: "HOSPITALITY & DINING MANAGEMENT",
+  //   description:
+  //     "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+  //   live: "https://ilillii-restauarant.pro.et/",
+  //   repo: "Ilillii-bar-and-restaurant",
+  //   image: "/images/ililli-restaurant.jpg",
+  //   url: "ilillii.pro.et",
+  // },
 
   // {
   //   id: "hotel",
