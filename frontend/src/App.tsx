@@ -814,7 +814,7 @@ export default function App() {
                 </div>
                 <div>
                   <b>
-                    <AnimatedNumber value={100} />
+                    <AnimatedNumber value={92} />
                     <span>+</span>
                   </b>
                   <span>Public repositories</span>
