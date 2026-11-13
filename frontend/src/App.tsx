@@ -248,7 +248,7 @@ const projects = [
     image: "/images/ras-hotel.jpg",
     url: "rashotel.pro.et",
   },
-     {
+  {
     id: "odaroba",
     name: "Oda Roba General Hospital",
     type: "Full-stack",
