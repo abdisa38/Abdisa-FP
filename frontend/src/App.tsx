@@ -132,18 +132,7 @@ function SectionHeading({
 
 const projects = [
 
-  {
-    id: "doho-lodge",
-    name: "Doho Lodge and Hot Springs",
-    type: "Web / Hospitality",
-    category: "HOSPITALITY & ECO-TOURISM",
-    description:
-      "An eco-lodge and natural hot springs resort website at the northern edge of Awash National Park, Ethiopia, showcasing room bookings, wellness retreats, wildlife safaris, and local excursions.",
-    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
-    live: "https://doholodge.com/",
-    image: "/images/dohoo.png",
-    url: "doholodge.com",
-  },
+ 
   {
     id: "bale-mountains-trekking",
     name: "Bale Mountains Trekking Tours Ethiopia",
@@ -179,6 +168,18 @@ const projects = [
     live: "https://negashresort.com/",
     image: "/images/negashh.png",
     url: "negashresort.com",
+  },
+   {
+    id: "doho-lodge",
+    name: "Doho Lodge and Hot Springs",
+    type: "Web / Hospitality",
+    category: "HOSPITALITY & ECO-TOURISM",
+    description:
+      "An eco-lodge and natural hot springs resort website at the northern edge of Awash National Park, Ethiopia, showcasing room bookings, wellness retreats, wildlife safaris, and local excursions.",
+    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+    live: "https://doholodge.com/",
+    image: "/images/dohoo.png",
+    url: "doholodge.com",
   },
 
   {
