@@ -133,18 +133,7 @@ function SectionHeading({
 const projects = [
 
  
-  {
-    id: "bale-mountains-trekking",
-    name: "Bale Mountains Trekking Tours Ethiopia",
-    type: "Web / Tourism",
-    category: "ADVENTURE TOURISM & TREKKING",
-    description:
-      "An adventure tour and trekking operator platform based in Dinsho, Ethiopia, offering guided wildlife expeditions, multi-day hikes in Bale Mountains National Park, cultural excursions, and TripAdvisor/Google-backed traveler reviews.",
-    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
-    live: "https://balemountainstrekking.com/",
-    image: "/images/balee.png",
-    url: "balemountainstrekking.com",
-  },
+ 
   {
     id: "salayish-ecolodge",
     name: "Salayish Lodge and Park",
@@ -168,6 +157,18 @@ const projects = [
     live: "https://negashresort.com/",
     image: "/images/negashh.png",
     url: "negashresort.com",
+  },
+   {
+    id: "bale-mountains-trekking",
+    name: "Bale Mountains Trekking Tours Ethiopia",
+    type: "Web / Tourism",
+    category: "ADVENTURE TOURISM & TREKKING",
+    description:
+      "An adventure tour and trekking operator platform based in Dinsho, Ethiopia, offering guided wildlife expeditions, multi-day hikes in Bale Mountains National Park, cultural excursions, and TripAdvisor/Google-backed traveler reviews.",
+    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+    live: "https://balemountainstrekking.com/",
+    image: "/images/balee.png",
+    url: "balemountainstrekking.com",
   },
    {
     id: "doho-lodge",
