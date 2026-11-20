@@ -182,6 +182,19 @@ const projects = [
   //   image: "/images/dohoo.png",
   //   url: "doholodge.com",
   // },
+ {
+    id: "kiray",
+    name: "AddisKiray",
+    type: "Full-stack",
+    category: "AI-POWERED REAL ESTATE",
+    description:
+      "A better way to find a place to call home. Natural language AI conversational property matching using Google Gemini 2.0 and real-time chat.",
+    tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Gemini 2.0 AI"],
+    live: "https://www.addiskiray.tech/",
+    repo: "KirayAddis",
+    image: "/images/addis-kiray.jpg",
+    url: "addiskiray.tech",
+  },
 
   {
     id: "ctc",
@@ -197,19 +210,7 @@ const projects = [
     url: "ctc2026.codes",
   },
  
-  {
-    id: "kiray",
-    name: "AddisKiray",
-    type: "Full-stack",
-    category: "AI-POWERED REAL ESTATE",
-    description:
-      "A better way to find a place to call home. Natural language AI conversational property matching using Google Gemini 2.0 and real-time chat.",
-    tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Gemini 2.0 AI"],
-    live: "https://www.addiskiray.tech/",
-    repo: "KirayAddis",
-    image: "/images/addis-kiray.jpg",
-    url: "addiskiray.tech",
-  },
+ 
    {
     id: "mwu",
     name: "MWU Digital Clearance",
@@ -224,19 +225,7 @@ const projects = [
     url: "mwuclearance.tech",
   },
 
-  {
-    id: "ilillii",
-    name: "Ilillii Bar & Restaurant",
-    type: "Full-stack",
-    category: "HOSPITALITY & DINING MANAGEMENT",
-    description:
-      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://ilillii-restauarant.pro.et/",
-    repo: "Ilillii-bar-and-restaurant",
-    image: "/images/ililli-restaurant.jpg",
-    url: "ilillii.pro.et",
-  },
+ 
 
   // {
   //   id: "hotel",
@@ -263,6 +252,19 @@ const projects = [
     repo: "Oda-Roba-general-Hospital-ms",
     image: "/images/oda-roba-hospital.jpg",
     url: "odaroba.pro.et",
+  },
+   {
+    id: "ilillii",
+    name: "Ilillii Bar & Restaurant",
+    type: "Full-stack",
+    category: "HOSPITALITY & DINING MANAGEMENT",
+    description:
+      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+    live: "https://ilillii-restauarant.pro.et/",
+    repo: "Ilillii-bar-and-restaurant",
+    image: "/images/ililli-restaurant.jpg",
+    url: "ilillii.pro.et",
   },
 
 ]
