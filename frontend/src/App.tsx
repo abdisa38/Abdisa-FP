@@ -134,30 +134,30 @@ const projects = [
 
  
  
-  {
-    id: "salayish-ecolodge",
-    name: "Salayish Lodge and Park",
-    type: "Web / Hospitality",
-    category: "ECO-LODGE & HOSPITALITY",
-    description:
-      "A lakeside eco-lodge and nature retreat on the shores of Lake Babogaya in Bishoftu, Ethiopia, highlighting sustainable bamboo dining, handcrafted traditional Areke distillation, tranquil accommodations, and guest testimonials.",
-    tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
-    live: "https://www.salayishecolodge.com/",
-    image: "/images/salayishh.png",
-    url: "salayishecolodge.com",
-  },
-  {
-    id: "negash-resort",
-    name: "Negash Resort",
-    type: "Web / Hospitality",
-    category: "RESORT & WELLNESS HOSPITALITY",
-    description:
-      "A heritage wellness resort in Woliso, Ethiopia (established 1940), showcasing mineral-rich natural hot spring indoor/outdoor pools, spa services, Ethiopian cultural-themed rooms with ETB pricing, and online room reservations.",
-    tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
-    live: "https://negashresort.com/",
-    image: "/images/negashh.png",
-    url: "negashresort.com",
-  },
+  // {
+  //   id: "salayish-ecolodge",
+  //   name: "Salayish Lodge and Park",
+  //   type: "Web / Hospitality",
+  //   category: "ECO-LODGE & HOSPITALITY",
+  //   description:
+  //     "A lakeside eco-lodge and nature retreat on the shores of Lake Babogaya in Bishoftu, Ethiopia, highlighting sustainable bamboo dining, handcrafted traditional Areke distillation, tranquil accommodations, and guest testimonials.",
+  //   tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+  //   live: "https://www.salayishecolodge.com/",
+  //   image: "/images/salayishh.png",
+  //   url: "salayishecolodge.com",
+  // },
+  // {
+  //   id: "negash-resort",
+  //   name: "Negash Resort",
+  //   type: "Web / Hospitality",
+  //   category: "RESORT & WELLNESS HOSPITALITY",
+  //   description:
+  //     "A heritage wellness resort in Woliso, Ethiopia (established 1940), showcasing mineral-rich natural hot spring indoor/outdoor pools, spa services, Ethiopian cultural-themed rooms with ETB pricing, and online room reservations.",
+  //   tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+  //   live: "https://negashresort.com/",
+  //   image: "/images/negashh.png",
+  //   url: "negashresort.com",
+  // },
    {
     id: "bale-mountains-trekking",
     name: "Bale Mountains Trekking Tours Ethiopia",
@@ -170,18 +170,18 @@ const projects = [
     image: "/images/balee.png",
     url: "balemountainstrekking.com",
   },
-   {
-    id: "doho-lodge",
-    name: "Doho Lodge and Hot Springs",
-    type: "Web / Hospitality",
-    category: "HOSPITALITY & ECO-TOURISM",
-    description:
-      "An eco-lodge and natural hot springs resort website at the northern edge of Awash National Park, Ethiopia, showcasing room bookings, wellness retreats, wildlife safaris, and local excursions.",
-    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
-    live: "https://doholodge.com/",
-    image: "/images/dohoo.png",
-    url: "doholodge.com",
-  },
+  //  {
+  //   id: "doho-lodge",
+  //   name: "Doho Lodge and Hot Springs",
+  //   type: "Web / Hospitality",
+  //   category: "HOSPITALITY & ECO-TOURISM",
+  //   description:
+  //     "An eco-lodge and natural hot springs resort website at the northern edge of Awash National Park, Ethiopia, showcasing room bookings, wellness retreats, wildlife safaris, and local excursions.",
+  //   tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+  //   live: "https://doholodge.com/",
+  //   image: "/images/dohoo.png",
+  //   url: "doholodge.com",
+  // },
 
   {
     id: "ctc",
@@ -205,38 +205,38 @@ const projects = [
     description:
       "A better way to find a place to call home. Natural language AI conversational property matching using Google Gemini 2.0 and real-time chat.",
     tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Gemini 2.0 AI"],
-    live: "https://addiskiray.pro.et/",
+    live: "https://www.addiskiray.tech/",
     repo: "KirayAddis",
     image: "/images/addis-kiray.jpg",
     url: "addiskiray.pro.et",
   },
-  //  {
-  //   id: "mwu",
-  //   name: "MWU Digital Clearance",
-  //   type: "Full-stack",
-  //   category: "ENTERPRISE UNIVERSITY PLATFORM",
-  //   description:
-  //     "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
-  //   tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
-  //   live: "https://mwu.pro.et",
-  //   repo: "mwuu-cms-web-based",
-  //   image: "/images/mwu-cms.jpg",
-  //   url: "mwu.pro.et",
-  // },
+   {
+    id: "mwu",
+    name: "MWU Digital Clearance",
+    type: "Full-stack",
+    category: "ENTERPRISE UNIVERSITY PLATFORM",
+    description:
+      "From six desks to one seamless flow. Digital multi-desk clearance pipeline with cryptographic SHA-256 and QR-verified certificates.",
+    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Tailwind CSS"],
+    live: "https://www.mwuclearance.tech/",
+    repo: "mwuu-cms-web-based",
+    image: "/images/mwu-cms.jpg",
+    url: "mwu.pro.et",
+  },
 
-  // {
-  //   id: "ilillii",
-  //   name: "Ilillii Bar & Restaurant",
-  //   type: "Full-stack",
-  //   category: "HOSPITALITY & DINING MANAGEMENT",
-  //   description:
-  //     "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
-  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-  //   live: "https://ilillii-restauarant.pro.et/",
-  //   repo: "Ilillii-bar-and-restaurant",
-  //   image: "/images/ililli-restaurant.jpg",
-  //   url: "ilillii.pro.et",
-  // },
+  {
+    id: "ilillii",
+    name: "Ilillii Bar & Restaurant",
+    type: "Full-stack",
+    category: "HOSPITALITY & DINING MANAGEMENT",
+    description:
+      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+    live: "https://ilillii-restauarant.pro.et/",
+    repo: "Ilillii-bar-and-restaurant",
+    image: "/images/ililli-restaurant.jpg",
+    url: "ilillii.pro.et",
+  },
 
   // {
   //   id: "hotel",
@@ -251,19 +251,19 @@ const projects = [
   //   image: "/images/ras-hotel.jpg",
   //   url: "rashotel.pro.et",
   // },
-  // {
-  //   id: "odaroba",
-  //   name: "Oda Roba General Hospital",
-  //   type: "Full-stack",
-  //   category: "HEALTHCARE MANAGEMENT SYSTEM",
-  //   description:
-  //     "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
-  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
-  //   live: "https://odarobahospital.pro.et/",
-  //   repo: "Oda-Roba-general-Hospital-ms",
-  //   image: "/images/oda-roba-hospital.jpg",
-  //   url: "odaroba.pro.et",
-  // },
+  {
+    id: "odaroba",
+    name: "Oda Roba General Hospital",
+    type: "Full-stack",
+    category: "HEALTHCARE MANAGEMENT SYSTEM",
+    description:
+      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
+    live: "https://odarobahospital.pro.et/",
+    repo: "Oda-Roba-general-Hospital-ms",
+    image: "/images/oda-roba-hospital.jpg",
+    url: "odaroba.pro.et",
+  },
 
 ]
 
