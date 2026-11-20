@@ -208,7 +208,7 @@ const projects = [
     live: "https://www.addiskiray.tech/",
     repo: "KirayAddis",
     image: "/images/addis-kiray.jpg",
-    url: "addiskiray.pro.et",
+    url: "addiskiray.tech",
   },
    {
     id: "mwu",
@@ -221,7 +221,7 @@ const projects = [
     live: "https://www.mwuclearance.tech/",
     repo: "mwuu-cms-web-based",
     image: "/images/mwu-cms.jpg",
-    url: "mwu.pro.et",
+    url: "mwuclearance.tech",
   },
 
   {
