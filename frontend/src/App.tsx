@@ -144,18 +144,7 @@ const projects = [
     image: "/images/meskot.jpg",
     url: "meskottculinary.com",
   },
-  {
-    id: "dukamo-coffee",
-    name: "Dukamo Coffee",
-    type: "Web / E-Commerce",
-    category: "SPECIALTY COFFEE & E-COMMERCE",
-    description:
-      "A specialty Ethiopian coffee roastery, café chain, and e-commerce platform rooted in Sidama, showcasing flagship coffee shops (Hawassa, Mafi, Bherawi), online roasted bean ordering, food menus, and brand heritage storytelling.",
-    tags: ["React", "JavaScript", "HTML5", "CSS3", "E-Commerce"],
-    live: "https://www.dukamocoffee.com/",
-    image: "/images/dukamo.jpg",
-    url: "dukamocoffee.com",
-  },
+
   {
     id: "yama-tours-ethiopia",
     name: "Yama Ethiopia Tours",
@@ -169,16 +158,16 @@ const projects = [
     url: "yamatoursethiopia.com",
   },
   {
-    id: "aman-ethiopia-tours",
-    name: "Aman Ethiopia Tours",
-    type: "Web / Tourism",
-    category: "TOURISM & TRAVEL BOOKING",
+    id: "dukamo-coffee",
+    name: "Dukamo Coffee",
+    type: "Web / E-Commerce",
+    category: "SPECIALTY COFFEE & E-COMMERCE",
     description:
-      "An award-winning licensed tour operator and e-commerce travel booking platform based in Addis Ababa, offering customizable and fixed-date expeditions across Ethiopia and East Africa, transparent USD package pricing, online cart checkout, and 1,000+ verified TripAdvisor reviews.",
-    tags: ["WordPress", "WooCommerce", "PHP", "HTML5", "CSS3", "JavaScript"],
-    live: "https://amanethiopiatours.com/",
-    image: "/images/amana.jpg",
-    url: "amanethiopiatours.com",
+      "A specialty Ethiopian coffee roastery, café chain, and e-commerce platform rooted in Sidama, showcasing flagship coffee shops (Hawassa, Mafi, Bherawi), online roasted bean ordering, food menus, and brand heritage storytelling.",
+    tags: ["React", "JavaScript", "HTML5", "CSS3", "E-Commerce"],
+    live: "https://www.dukamocoffee.com/",
+    image: "/images/dukamo.jpg",
+    url: "dukamocoffee.com",
   },
   {
     id: "addis-hiwot-hospital",
@@ -191,6 +180,18 @@ const projects = [
     live: "https://www.addishiwotgeneralhospital.com/",
     image: "/images/addis.jpg",
     url: "addishiwotgeneralhospital.com",
+  },
+    {
+    id: "aman-ethiopia-tours",
+    name: "Aman Ethiopia Tours",
+    type: "Web / Tourism",
+    category: "TOURISM & TRAVEL BOOKING",
+    description:
+      "An award-winning licensed tour operator and e-commerce travel booking platform based in Addis Ababa, offering customizable and fixed-date expeditions across Ethiopia and East Africa, transparent USD package pricing, online cart checkout, and 1,000+ verified TripAdvisor reviews.",
+    tags: ["WordPress", "WooCommerce", "PHP", "HTML5", "CSS3", "JavaScript"],
+    live: "https://amanethiopiatours.com/",
+    image: "/images/amana.jpg",
+    url: "amanethiopiatours.com",
   },
   {
     id: "haros-fitness",
@@ -348,19 +349,19 @@ const projects = [
   //   image: "/images/oda-roba-hospital.jpg",
   //   url: "odaroba.pro.et",
   // },
-  //  {
-  //   id: "ilillii",
-  //   name: "Ilillii Bar & Restaurant",
-  //   type: "Full-stack",
-  //   category: "HOSPITALITY & DINING MANAGEMENT",
-  //   description:
-  //     "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
-  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-  //   live: "https://ilillii-restauarant.pro.et/",
-  //   repo: "Ilillii-bar-and-restaurant",
-  //   image: "/images/ililli-restaurant.jpg",
-  //   url: "ilillii.pro.et",
-  // },
+   {
+    id: "ilillii",
+    name: "Ilillii Bar & Restaurant",
+    type: "Full-stack",
+    category: "HOSPITALITY & DINING MANAGEMENT",
+    description:
+      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+    live: "https://ilillii-restauarant.pro.et/",
+    repo: "Ilillii-bar-and-restaurant",
+    image: "/images/ililli-restaurant.jpg",
+    url: "ilillii.pro.et",
+  },
 
 ]
 
