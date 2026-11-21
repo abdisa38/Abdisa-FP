@@ -1,0 +1,18 @@
+{
+  "name": "Abdisa Awel — Full-Stack Developer",
+  "short_name": "Abdisa Awel",
+  "description": "Portfolio of Abdisa Awel, Full-Stack Developer & Software Engineer based in Addis Ababa, Ethiopia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101110",
+  "theme_color": "#101110",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

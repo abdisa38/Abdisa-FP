@@ -583,7 +583,7 @@ function GithubActivity() {
             <span>Small commits. Steady progress.</span>
           </div>
         </div>
-        <a className="text-link" href={github} target="_blank" rel="noreferrer">
+        <a className="text-link" href={github} target="_blank" rel="noopener noreferrer">
           View GitHub <ArrowUpRight size={15} />
         </a>
       </div>
@@ -999,7 +999,7 @@ export default function App() {
             <a
               href={github}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="text-link"
             >
               All repositories <ArrowUpRight size={16} />
@@ -1019,7 +1019,7 @@ export default function App() {
                       href={project.live}
                       className="project-preview-link"
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                       aria-label={`Visit ${project.name} live website`}
                     >
                       <ProjectPreview project={project} />
@@ -1044,7 +1044,7 @@ export default function App() {
                         ))}
                       </div>
                       <div className="project-links">
-                        <a href={project.live} target="_blank" rel="noreferrer">
+                        <a href={project.live} target="_blank" rel="noopener noreferrer">
                           <Globe size={14} /> Live website{" "}
                           <ArrowUpRight size={13} />
                         </a>
