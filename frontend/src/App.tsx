@@ -265,6 +265,20 @@ const projects = [
     live: "https://balemountainstrekking.com/",
     image: "/images/balee.png",
     url: "balemountainstrekking.com",
+    
+  },
+   {
+    id: "ilillii",
+    name: "Ilillii Bar & Restaurant",
+    type: "Full-stack",
+    category: "HOSPITALITY & DINING MANAGEMENT",
+    description:
+      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+    live: "https://ilillii-restauarant.pro.et/",
+    repo: "Ilillii-bar-and-restaurant",
+    image: "/images/ililli-restaurant.jpg",
+    url: "ilillii.pro.et",
   },
   //  {
   //   id: "doho-lodge",
@@ -349,19 +363,7 @@ const projects = [
   //   image: "/images/oda-roba-hospital.jpg",
   //   url: "odaroba.pro.et",
   // },
-   {
-    id: "ilillii",
-    name: "Ilillii Bar & Restaurant",
-    type: "Full-stack",
-    category: "HOSPITALITY & DINING MANAGEMENT",
-    description:
-      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://ilillii-restauarant.pro.et/",
-    repo: "Ilillii-bar-and-restaurant",
-    image: "/images/ililli-restaurant.jpg",
-    url: "ilillii.pro.et",
-  },
+  
 
 ]
 
