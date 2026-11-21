@@ -1458,7 +1458,7 @@ export default function App() {
                   <span>+251 938 890 645</span>
                   <ArrowUpRight size={15} />
                 </a>
-                <a href={github} target="_blank" rel="noreferrer">
+                <a href={github} target="_blank" rel="noopener noreferrer">
                   <Github size={16} />
                   <span>GitHub / abdisa38</span>
                   <ArrowUpRight size={15} />
@@ -1516,7 +1516,7 @@ export default function App() {
             <a
               href={resume}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="text-link"
             >
               Open PDF <ExternalLink size={14} />
