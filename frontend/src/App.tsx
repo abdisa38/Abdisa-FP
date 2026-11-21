@@ -201,7 +201,7 @@ const projects = [
       "A modern fitness and wellness club website located in Bisrate Gebriel, Addis Ababa, showcasing kickboxing, CrossFit, group exercise studios, a dedicated women-only training area, spa and Moroccan bath facilities, and reservation inquiries.",
     tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
     live: "https://harosfitness.com/",
-    image: "/images/hwt.jpg",
+    image: "/images/hfw.jpg",
     url: "harosfitness.com",
   },
   // {
