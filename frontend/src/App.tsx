@@ -144,18 +144,17 @@ const projects = [
     image: "/images/meskot.jpg",
     url: "meskottculinary.com",
   },
-
   {
-    id: "yama-tours-ethiopia",
-    name: "Yama Ethiopia Tours",
-    type: "Web / Tourism",
-    category: "TOURISM & TRAVEL AGENCY",
+    id: "addis-hiwot-hospital",
+    name: "Addis Hiwot General Hospital",
+    type: "Web / Healthcare",
+    category: "HEALTHCARE & HOSPITAL SERVICES",
     description:
-      "A comprehensive tour operator and travel agency platform based in Addis Ababa (founded in 2009), offering custom itinerary builders, multi-day historical, cultural, festival, and trekking packages across Ethiopia, and live Google review integration.",
-    tags: ["Next js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://yamatoursethiopia.com/",
-    image: "/images/yama.jpg",
-    url: "yamatoursethiopia.com",
+      "A comprehensive healthcare and hospital portal highlighting 25+ years of medical care, 70+ specialist doctors across ICU/NICU, diagnostic labs, and gynecology, an interactive doctor availability calendar, online appointment scheduling, and pharmacy request workflows.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+    live: "https://www.addishiwotgeneralhospital.com/",
+    image: "/images/addis.jpg",
+    url: "addishiwotgeneralhospital.com",
   },
   {
     id: "dukamo-coffee",
@@ -169,17 +168,17 @@ const projects = [
     image: "/images/dukamo.jpg",
     url: "dukamocoffee.com",
   },
-  {
-    id: "addis-hiwot-hospital",
-    name: "Addis Hiwot General Hospital",
-    type: "Web / Healthcare",
-    category: "HEALTHCARE & HOSPITAL SERVICES",
+   {
+    id: "haros-fitness",
+    name: "Haros Fitness",
+    type: "Web / Wellness",
+    category: "FITNESS & WELLNESS CLUB",
     description:
-      "A comprehensive healthcare and hospital portal highlighting 25+ years of medical care, 70+ specialist doctors across ICU/NICU, diagnostic labs, and gynecology, an interactive doctor availability calendar, online appointment scheduling, and pharmacy request workflows.",
+      "A modern fitness and wellness club website located in Bisrate Gebriel, Addis Ababa, showcasing kickboxing, CrossFit, group exercise studios, a dedicated women-only training area, spa and Moroccan bath facilities, and reservation inquiries.",
     tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://www.addishiwotgeneralhospital.com/",
-    image: "/images/addis.jpg",
-    url: "addishiwotgeneralhospital.com",
+    live: "https://harosfitness.com/",
+    image: "/images/hfw.jpg",
+    url: "harosfitness.com",
   },
     {
     id: "aman-ethiopia-tours",
@@ -193,18 +192,24 @@ const projects = [
     image: "/images/amana.jpg",
     url: "amanethiopiatours.com",
   },
+
   {
-    id: "haros-fitness",
-    name: "Haros Fitness",
-    type: "Web / Wellness",
-    category: "FITNESS & WELLNESS CLUB",
+    id: "yama-tours-ethiopia",
+    name: "Yama Ethiopia Tours",
+    type: "Web / Tourism",
+    category: "TOURISM & TRAVEL AGENCY",
     description:
-      "A modern fitness and wellness club website located in Bisrate Gebriel, Addis Ababa, showcasing kickboxing, CrossFit, group exercise studios, a dedicated women-only training area, spa and Moroccan bath facilities, and reservation inquiries.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://harosfitness.com/",
-    image: "/images/hfw.jpg",
-    url: "harosfitness.com",
+      "A comprehensive tour operator and travel agency platform based in Addis Ababa (founded in 2009), offering custom itinerary builders, multi-day historical, cultural, festival, and trekking packages across Ethiopia, and live Google review integration.",
+    tags: ["Next js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+    live: "https://yamatoursethiopia.com/",
+    image: "/images/yama.jpg",
+    url: "yamatoursethiopia.com",
   },
+  
+ 
+  
+  
+  
   // {
   //   id: "gift-real-estate",
   //   name: "GIFT Real Estate",
