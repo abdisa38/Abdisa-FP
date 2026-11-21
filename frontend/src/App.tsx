@@ -132,7 +132,102 @@ function SectionHeading({
 
 const projects = [
 
- 
+ {
+    id: "meskott-culinary",
+    name: "Meskott Culinary Experience",
+    type: "Web / Hospitality",
+    category: "FINE DINING & HOSPITALITY",
+    description:
+      "An upscale fine dining restaurant and immersive bar web platform in Arat Killo, Addis Ababa, featuring interactive 360° indoor/outdoor virtual tours, multi-zone table reservations, chef showcases, and corporate TIN invoicing support.",
+    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    live: "https://meskottculinary.com/",
+    image: "/images/meskot.jpg",
+    url: "meskottculinary.com",
+  },
+  {
+    id: "dukamo-coffee",
+    name: "Dukamo Coffee",
+    type: "Web / E-Commerce",
+    category: "SPECIALTY COFFEE & E-COMMERCE",
+    description:
+      "A specialty Ethiopian coffee roastery, café chain, and e-commerce platform rooted in Sidama, showcasing flagship coffee shops (Hawassa, Mafi, Bherawi), online roasted bean ordering, food menus, and brand heritage storytelling.",
+    tags: ["React", "JavaScript", "HTML5", "CSS3", "E-Commerce"],
+    live: "https://www.dukamocoffee.com/",
+    image: "/images/dukamo.jpg",
+    url: "dukamocoffee.com",
+  },
+  {
+    id: "yama-tours-ethiopia",
+    name: "Yama Ethiopia Tours",
+    type: "Web / Tourism",
+    category: "TOURISM & TRAVEL AGENCY",
+    description:
+      "A comprehensive tour operator and travel agency platform based in Addis Ababa (founded in 2009), offering custom itinerary builders, multi-day historical, cultural, festival, and trekking packages across Ethiopia, and live Google review integration.",
+    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    live: "https://yamatoursethiopia.com/",
+    image: "/images/yama.jpg",
+    url: "yamatoursethiopia.com",
+  },
+  {
+    id: "aman-ethiopia-tours",
+    name: "Aman Ethiopia Tours",
+    type: "Web / Tourism",
+    category: "TOURISM & TRAVEL BOOKING",
+    description:
+      "An award-winning licensed tour operator and e-commerce travel booking platform based in Addis Ababa, offering customizable and fixed-date expeditions across Ethiopia and East Africa, transparent USD package pricing, online cart checkout, and 1,000+ verified TripAdvisor reviews.",
+    tags: ["WordPress", "WooCommerce", "PHP", "HTML5", "CSS3", "JavaScript"],
+    live: "https://amanethiopiatours.com/",
+    image: "/images/amana.jpg",
+    url: "amanethiopiatours.com",
+  },
+  {
+    id: "addis-hiwot-hospital",
+    name: "Addis Hiwot General Hospital",
+    type: "Web / Healthcare",
+    category: "HEALTHCARE & HOSPITAL SERVICES",
+    description:
+      "A comprehensive healthcare and hospital portal highlighting 25+ years of medical care, 70+ specialist doctors across ICU/NICU, diagnostic labs, and gynecology, an interactive doctor availability calendar, online appointment scheduling, and pharmacy request workflows.",
+    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    live: "https://www.addishiwotgeneralhospital.com/",
+    image: "/images/addis.jpg",
+    url: "addishiwotgeneralhospital.com",
+  },
+  {
+    id: "haros-fitness",
+    name: "Haros Fitness",
+    type: "Web / Wellness",
+    category: "FITNESS & WELLNESS CLUB",
+    description:
+      "A modern fitness and wellness club website located in Bisrate Gebriel, Addis Ababa, showcasing kickboxing, CrossFit, group exercise studios, a dedicated women-only training area, spa and Moroccan bath facilities, and reservation inquiries.",
+    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    live: "https://harosfitness.com/",
+    image: "/images/hwt.jpg",
+    url: "harosfitness.com",
+  },
+  // {
+  //   id: "gift-real-estate",
+  //   name: "GIFT Real Estate",
+  //   type: "Web / Real Estate",
+  //   category: "REAL ESTATE & PROPERTY LISTINGS",
+  //   description:
+  //     "A real estate developer and property marketplace platform in Addis Ababa (established 2005), featuring searchable residential and mixed-use apartment listings across CMC, La Gare, 22 Mazoriya, and Ayat, property specifications, user accounts, and bilingual updates.",
+  //   tags: ["WordPress", "PHP", "HTML5", "CSS3", "JavaScript", "Property Listing Engine"],
+  //   live: "https://giftrealestate.com.et/",
+  //   image: "/images/gift-real-estate.jpg",
+  //   url: "giftrealestate.com.et",
+  // },
+  {
+    id: "dablo-law-firm",
+    name: "DABLO Law Firm",
+    type: "Web / Corporate Legal",
+    category: "CORPORATE & COMMERCIAL LAW",
+    description:
+      "A full-service Ethiopian corporate law firm portal affiliated with the Lex Africa alliance, showcasing 17 specialized legal practice areas, regulatory insights, downloadable PDF legal guides on M&A, ESG, and investment directives, and executive profiles.",
+    tags: ["WordPress", "PHP", "Elementor", "HTML5", "CSS3", "JavaScript"],
+    live: "https://dablolawfirm.com/",
+    image: "/images/dablo.jpg",
+    url: "dablolawfirm.com",
+  },
  
   // {
   //   id: "salayish-ecolodge",
@@ -240,32 +335,32 @@ const projects = [
   //   image: "/images/ras-hotel.jpg",
   //   url: "rashotel.pro.et",
   // },
-  {
-    id: "odaroba",
-    name: "Oda Roba General Hospital",
-    type: "Full-stack",
-    category: "HEALTHCARE MANAGEMENT SYSTEM",
-    description:
-      "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
-    live: "https://odarobahospital.pro.et/",
-    repo: "Oda-Roba-general-Hospital-ms",
-    image: "/images/oda-roba-hospital.jpg",
-    url: "odaroba.pro.et",
-  },
-   {
-    id: "ilillii",
-    name: "Ilillii Bar & Restaurant",
-    type: "Full-stack",
-    category: "HOSPITALITY & DINING MANAGEMENT",
-    description:
-      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://ilillii-restauarant.pro.et/",
-    repo: "Ilillii-bar-and-restaurant",
-    image: "/images/ililli-restaurant.jpg",
-    url: "ilillii.pro.et",
-  },
+  // {
+  //   id: "odaroba",
+  //   name: "Oda Roba General Hospital",
+  //   type: "Full-stack",
+  //   category: "HEALTHCARE MANAGEMENT SYSTEM",
+  //   description:
+  //     "Hospital EHR and clinical operations platform featuring appointment bookings, patient queues, doctor triage workspaces, laboratory orders, and pharmacy dispensing.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS"],
+  //   live: "https://odarobahospital.pro.et/",
+  //   repo: "Oda-Roba-general-Hospital-ms",
+  //   image: "/images/oda-roba-hospital.jpg",
+  //   url: "odaroba.pro.et",
+  // },
+  //  {
+  //   id: "ilillii",
+  //   name: "Ilillii Bar & Restaurant",
+  //   type: "Full-stack",
+  //   category: "HOSPITALITY & DINING MANAGEMENT",
+  //   description:
+  //     "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+  //   live: "https://ilillii-restauarant.pro.et/",
+  //   repo: "Ilillii-bar-and-restaurant",
+  //   image: "/images/ililli-restaurant.jpg",
+  //   url: "ilillii.pro.et",
+  // },
 
 ]
 
