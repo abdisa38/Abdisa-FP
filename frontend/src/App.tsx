@@ -925,7 +925,7 @@ export default function App() {
                 </div>
                 <div>
                   <b>
-                    <AnimatedNumber value={3} decimals={1} />k<span>+</span>
+                    <AnimatedNumber value={3} />k<span>+</span>
                   </b>
                   <span>GitHub commits</span>
                 </div>
