@@ -131,6 +131,19 @@ function SectionHeading({
 }
 
 const projects = [
+ 
+  {
+    id: "nurobe-hotel",
+    name: "Nurobe Hotel",
+    type: "Web / Hospitality",
+    category: "HOTEL & LUXURY HOSPITALITY",
+    description:
+      "A modern hotel and restaurant web platform in Bale Robe, Oromia, serving as the premier gateway to Bale Mountains National Park with online room reservations, luxury suite showcases, on-site dining booking, and corporate event hosting.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS", "MongoDB Atlas"],
+    live: "https://www.nurobehotel.com/",
+    image: "/images/nurobe.jpg",
+    url: "nurobehotel.com",
+  },
 
   {
     id: "meskott-culinary",
@@ -170,18 +183,7 @@ const projects = [
     image: "/images/amana.jpg",
     url: "amanethiopiatours.com",
   },
- {
-    id: "haros-fitness",
-    name: "Haros Fitness",
-    type: "Web / Wellness",
-    category: "FITNESS & WELLNESS CLUB",
-    description:
-      "A modern fitness and wellness club website located in Bisrate Gebriel, Addis Ababa, showcasing kickboxing, CrossFit, group exercise studios, a dedicated women-only training area, spa and Moroccan bath facilities, and reservation inquiries.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://harosfitness.com/",
-    image: "/images/hfw.jpg",
-    url: "harosfitness.com",
-  },
+ 
   {
     id: "yama-tours-ethiopia",
     name: "Yama Ethiopia Tours",
