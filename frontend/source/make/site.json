@@ -1,0 +1,14 @@
+{
+  "title": "Abdisa Awel — Full-Stack Developer",
+  "description": "Full-stack software engineer with 2+ years of experience building scalable, production-ready web applications with React, Next.js, TypeScript, Node.js, and AI integrations.",
+  "robots": {
+    "index": true
+  },
+  "openGraph": {
+    "image": "/images/abdisa-awel.jpg"
+  },
+  "accessibility": {
+    "addBypassLinks": true,
+    "ignoreReducedMotion": false
+  }
+}

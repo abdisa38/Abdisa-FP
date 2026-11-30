@@ -144,18 +144,7 @@ const projects = [
     image: "/images/meskot.jpg",
     url: "meskottculinary.com",
   },
-  {
-    id: "addis-hiwot-hospital",
-    name: "Addis Hiwot General Hospital",
-    type: "Web / Healthcare",
-    category: "HEALTHCARE & HOSPITAL SERVICES",
-    description:
-      "A comprehensive healthcare and hospital portal highlighting 25+ years of medical care, 70+ specialist doctors across ICU/NICU, diagnostic labs, and gynecology, an interactive doctor availability calendar, online appointment scheduling, and pharmacy request workflows.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://www.addishiwotgeneralhospital.com/",
-    image: "/images/addis.jpg",
-    url: "addishiwotgeneralhospital.com",
-  },
+ 
   {
     id: "dukamo-coffee",
     name: "Dukamo Coffee",
@@ -168,18 +157,7 @@ const projects = [
     image: "/images/dukamo.jpg",
     url: "dukamocoffee.com",
   },
-  {
-    id: "haros-fitness",
-    name: "Haros Fitness",
-    type: "Web / Wellness",
-    category: "FITNESS & WELLNESS CLUB",
-    description:
-      "A modern fitness and wellness club website located in Bisrate Gebriel, Addis Ababa, showcasing kickboxing, CrossFit, group exercise studios, a dedicated women-only training area, spa and Moroccan bath facilities, and reservation inquiries.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://harosfitness.com/",
-    image: "/images/hfw.jpg",
-    url: "harosfitness.com",
-  },
+ 
   {
     id: "aman-ethiopia-tours",
     name: "Aman Ethiopia Tours",
@@ -192,7 +170,18 @@ const projects = [
     image: "/images/amana.jpg",
     url: "amanethiopiatours.com",
   },
-
+ {
+    id: "haros-fitness",
+    name: "Haros Fitness",
+    type: "Web / Wellness",
+    category: "FITNESS & WELLNESS CLUB",
+    description:
+      "A modern fitness and wellness club website located in Bisrate Gebriel, Addis Ababa, showcasing kickboxing, CrossFit, group exercise studios, a dedicated women-only training area, spa and Moroccan bath facilities, and reservation inquiries.",
+    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+    live: "https://harosfitness.com/",
+    image: "/images/hfw.jpg",
+    url: "harosfitness.com",
+  },
   {
     id: "yama-tours-ethiopia",
     name: "Yama Ethiopia Tours",
@@ -206,97 +195,6 @@ const projects = [
     url: "yamatoursethiopia.com",
   },
 
-
-
-
-
-  // {
-  //   id: "gift-real-estate",
-  //   name: "GIFT Real Estate",
-  //   type: "Web / Real Estate",
-  //   category: "REAL ESTATE & PROPERTY LISTINGS",
-  //   description:
-  //     "A real estate developer and property marketplace platform in Addis Ababa (established 2005), featuring searchable residential and mixed-use apartment listings across CMC, La Gare, 22 Mazoriya, and Ayat, property specifications, user accounts, and bilingual updates.",
-  //   tags: ["WordPress", "PHP", "HTML5", "CSS3", "JavaScript", "Property Listing Engine"],
-  //   live: "https://giftrealestate.com.et/",
-  //   image: "/images/gift-real-estate.jpg",
-  //   url: "giftrealestate.com.et",
-  // },
-  {
-    id: "dablo-law-firm",
-    name: "DABLO Law Firm",
-    type: "Web / Corporate Legal",
-    category: "CORPORATE & COMMERCIAL LAW",
-    description:
-      "A full-service Ethiopian corporate law firm portal affiliated with the Lex Africa alliance, showcasing 17 specialized legal practice areas, regulatory insights, downloadable PDF legal guides on M&A, ESG, and investment directives, and executive profiles.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://dablolawfirm.com/",
-    image: "/images/dablo.jpg",
-    url: "dablolawfirm.com",
-  },
-
-  // {
-  //   id: "salayish-ecolodge",
-  //   name: "Salayish Lodge and Park",
-  //   type: "Web / Hospitality",
-  //   category: "ECO-LODGE & HOSPITALITY",
-  //   description:
-  //     "A lakeside eco-lodge and nature retreat on the shores of Lake Babogaya in Bishoftu, Ethiopia, highlighting sustainable bamboo dining, handcrafted traditional Areke distillation, tranquil accommodations, and guest testimonials.",
-  //   tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
-  //   live: "https://www.salayishecolodge.com/",
-  //   image: "/images/salayishh.png",
-  //   url: "salayishecolodge.com",
-  // },
-  // {
-  //   id: "negash-resort",
-  //   name: "Negash Resort",
-  //   type: "Web / Hospitality",
-  //   category: "RESORT & WELLNESS HOSPITALITY",
-  //   description:
-  //     "A heritage wellness resort in Woliso, Ethiopia (established 1940), showcasing mineral-rich natural hot spring indoor/outdoor pools, spa services, Ethiopian cultural-themed rooms with ETB pricing, and online room reservations.",
-  //   tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
-  //   live: "https://negashresort.com/",
-  //   image: "/images/negashh.png",
-  //   url: "negashresort.com",
-  // },
-  {
-    id: "bale-mountains-trekking",
-    name: "Bale Mountains Trekking Tours Ethiopia",
-    type: "Web / Tourism",
-    category: "ADVENTURE TOURISM & TREKKING",
-    description:
-      "An adventure tour and trekking operator platform based in Dinsho, Ethiopia, offering guided wildlife expeditions, multi-day hikes in Bale Mountains National Park, cultural excursions, and TripAdvisor/Google-backed traveler reviews.",
-    tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
-    live: "https://balemountainstrekking.com/",
-    image: "/images/balee.png",
-    url: "balemountainstrekking.com",
-
-  },
-  {
-    id: "ilillii",
-    name: "Ilillii Bar & Restaurant",
-    type: "Full-stack",
-    category: "HOSPITALITY & DINING MANAGEMENT",
-    description:
-      "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://ilillii-restauarant.pro.et/",
-    repo: "Ilillii-bar-and-restaurant",
-    image: "/images/ililli-restaurant.jpg",
-    url: "ilillii.pro.et",
-  },
-  //  {
-  //   id: "doho-lodge",
-  //   name: "Doho Lodge and Hot Springs",
-  //   type: "Web / Hospitality",
-  //   category: "HOSPITALITY & ECO-TOURISM",
-  //   description:
-  //     "An eco-lodge and natural hot springs resort website at the northern edge of Awash National Park, Ethiopia, showcasing room bookings, wellness retreats, wildlife safaris, and local excursions.",
-  //   tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
-  //   live: "https://doholodge.com/",
-  //   image: "/images/dohoo.png",
-  //   url: "doholodge.com",
-  // },
   {
     id: "kiray",
     name: "AddisKiray",
@@ -339,8 +237,105 @@ const projects = [
     image: "/images/mwu-cms.jpg",
     url: "mwuclearance.tech",
   },
+ // {
+  //   id: "addis-hiwot-hospital",
+  //   name: "Addis Hiwot General Hospital",
+  //   type: "Web / Healthcare",
+  //   category: "HEALTHCARE & HOSPITAL SERVICES",
+  //   description:
+  //     "A comprehensive healthcare and hospital portal highlighting 25+ years of medical care, 70+ specialist doctors across ICU/NICU, diagnostic labs, and gynecology, an interactive doctor availability calendar, online appointment scheduling, and pharmacy request workflows.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+  //   live: "https://www.addishiwotgeneralhospital.com/",
+  //   image: "/images/addis.jpg",
+  //   url: "addishiwotgeneralhospital.com",
+  // },
+  // {
+  //   id: "gift-real-estate",
+  //   name: "GIFT Real Estate",
+  //   type: "Web / Real Estate",
+  //   category: "REAL ESTATE & PROPERTY LISTINGS",
+  //   description:
+  //     "A real estate developer and property marketplace platform in Addis Ababa (established 2005), featuring searchable residential and mixed-use apartment listings across CMC, La Gare, 22 Mazoriya, and Ayat, property specifications, user accounts, and bilingual updates.",
+  //   tags: ["WordPress", "PHP", "HTML5", "CSS3", "JavaScript", "Property Listing Engine"],
+  //   live: "https://giftrealestate.com.et/",
+  //   image: "/images/gift-real-estate.jpg",
+  //   url: "giftrealestate.com.et",
+  // },
+  // {
+  //   id: "dablo-law-firm",
+  //   name: "DABLO Law Firm",
+  //   type: "Web / Corporate Legal",
+  //   category: "CORPORATE & COMMERCIAL LAW",
+  //   description:
+  //     "A full-service Ethiopian corporate law firm portal affiliated with the Lex Africa alliance, showcasing 17 specialized legal practice areas, regulatory insights, downloadable PDF legal guides on M&A, ESG, and investment directives, and executive profiles.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+  //   live: "https://dablolawfirm.com/",
+  //   image: "/images/dablo.jpg",
+  //   url: "dablolawfirm.com",
+  // },
 
+  // {
+  //   id: "salayish-ecolodge",
+  //   name: "Salayish Lodge and Park",
+  //   type: "Web / Hospitality",
+  //   category: "ECO-LODGE & HOSPITALITY",
+  //   description:
+  //     "A lakeside eco-lodge and nature retreat on the shores of Lake Babogaya in Bishoftu, Ethiopia, highlighting sustainable bamboo dining, handcrafted traditional Areke distillation, tranquil accommodations, and guest testimonials.",
+  //   tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+  //   live: "https://www.salayishecolodge.com/",
+  //   image: "/images/salayishh.png",
+  //   url: "salayishecolodge.com",
+  // },
+  // {
+  //   id: "negash-resort",
+  //   name: "Negash Resort",
+  //   type: "Web / Hospitality",
+  //   category: "RESORT & WELLNESS HOSPITALITY",
+  //   description:
+  //     "A heritage wellness resort in Woliso, Ethiopia (established 1940), showcasing mineral-rich natural hot spring indoor/outdoor pools, spa services, Ethiopian cultural-themed rooms with ETB pricing, and online room reservations.",
+  //   tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+  //   live: "https://negashresort.com/",
+  //   image: "/images/negashh.png",
+  //   url: "negashresort.com",
+  // },
+  // {
+  //   id: "bale-mountains-trekking",
+  //   name: "Bale Mountains Trekking Tours Ethiopia",
+  //   type: "Web / Tourism",
+  //   category: "ADVENTURE TOURISM & TREKKING",
+  //   description:
+  //     "An adventure tour and trekking operator platform based in Dinsho, Ethiopia, offering guided wildlife expeditions, multi-day hikes in Bale Mountains National Park, cultural excursions, and TripAdvisor/Google-backed traveler reviews.",
+  //   tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+  //   live: "https://balemountainstrekking.com/",
+  //   image: "/images/balee.png",
+  //   url: "balemountainstrekking.com",
 
+  // },
+  // {
+  //   id: "ilillii",
+  //   name: "Ilillii Bar & Restaurant",
+  //   type: "Full-stack",
+  //   category: "HOSPITALITY & DINING MANAGEMENT",
+  //   description:
+  //     "Full-stack restaurant operations platform in Bale Robe with multilingual menu (Afaan Oromo, Amharic), real-time order tracking, kitchen queue, and staff RBAC.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+  //   live: "https://ilillii-restauarant.pro.et/",
+  //   repo: "Ilillii-bar-and-restaurant",
+  //   image: "/images/ililli-restaurant.jpg",
+  //   url: "ilillii.pro.et",
+  // },
+  //  {
+  //   id: "doho-lodge",
+  //   name: "Doho Lodge and Hot Springs",
+  //   type: "Web / Hospitality",
+  //   category: "HOSPITALITY & ECO-TOURISM",
+  //   description:
+  //     "An eco-lodge and natural hot springs resort website at the northern edge of Awash National Park, Ethiopia, showcasing room bookings, wellness retreats, wildlife safaris, and local excursions.",
+  //   tags: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Material UI"],
+  //   live: "https://doholodge.com/",
+  //   image: "/images/dohoo.png",
+  //   url: "doholodge.com",
+  // },
 
   // {
   //   id: "hotel",
