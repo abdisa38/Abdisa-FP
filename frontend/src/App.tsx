@@ -132,7 +132,7 @@ function SectionHeading({
 
 const projects = [
 
- {
+  {
     id: "meskott-culinary",
     name: "Meskott Culinary Experience",
     type: "Web / Hospitality",
@@ -168,7 +168,7 @@ const projects = [
     image: "/images/dukamo.jpg",
     url: "dukamocoffee.com",
   },
-   {
+  {
     id: "haros-fitness",
     name: "Haros Fitness",
     type: "Web / Wellness",
@@ -180,7 +180,7 @@ const projects = [
     image: "/images/hfw.jpg",
     url: "harosfitness.com",
   },
-    {
+  {
     id: "aman-ethiopia-tours",
     name: "Aman Ethiopia Tours",
     type: "Web / Tourism",
@@ -205,11 +205,11 @@ const projects = [
     image: "/images/yama.jpg",
     url: "yamatoursethiopia.com",
   },
-  
- 
-  
-  
-  
+
+
+
+
+
   // {
   //   id: "gift-real-estate",
   //   name: "GIFT Real Estate",
@@ -234,7 +234,7 @@ const projects = [
     image: "/images/dablo.jpg",
     url: "dablolawfirm.com",
   },
- 
+
   // {
   //   id: "salayish-ecolodge",
   //   name: "Salayish Lodge and Park",
@@ -259,7 +259,7 @@ const projects = [
   //   image: "/images/negashh.png",
   //   url: "negashresort.com",
   // },
-   {
+  {
     id: "bale-mountains-trekking",
     name: "Bale Mountains Trekking Tours Ethiopia",
     type: "Web / Tourism",
@@ -270,9 +270,9 @@ const projects = [
     live: "https://balemountainstrekking.com/",
     image: "/images/balee.png",
     url: "balemountainstrekking.com",
-    
+
   },
-   {
+  {
     id: "ilillii",
     name: "Ilillii Bar & Restaurant",
     type: "Full-stack",
@@ -297,7 +297,7 @@ const projects = [
   //   image: "/images/dohoo.png",
   //   url: "doholodge.com",
   // },
- {
+  {
     id: "kiray",
     name: "AddisKiray",
     type: "Full-stack",
@@ -324,9 +324,9 @@ const projects = [
     image: "/images/ctc-learning-platform.jpg",
     url: "ctc2026.codes",
   },
- 
- 
-   {
+
+
+  {
     id: "mwu",
     name: "MWU Digital Clearance",
     type: "Full-stack",
@@ -340,7 +340,7 @@ const projects = [
     url: "mwuclearance.tech",
   },
 
- 
+
 
   // {
   //   id: "hotel",
@@ -368,7 +368,7 @@ const projects = [
   //   image: "/images/oda-roba-hospital.jpg",
   //   url: "odaroba.pro.et",
   // },
-  
+
 
 ]
 
@@ -928,7 +928,7 @@ export default function App() {
                 </div>
                 <div>
                   <b>
-                    <AnimatedNumber value={2.7} decimals={1} />k<span>+</span>
+                    <AnimatedNumber value={3} decimals={1} />k<span>+</span>
                   </b>
                   <span>GitHub commits</span>
                 </div>
