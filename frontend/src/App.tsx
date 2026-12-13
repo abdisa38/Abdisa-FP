@@ -892,7 +892,7 @@ export default function App() {
               </p>
               <AnimatedHeadline />
               <p className="hero-description">
-                Full-stack developer with 2+ years of experience.
+                Full-stack developer with 3+ years of experience.
                 <br className="desktop-break" /> I turn complex ideas into
                 simple, reliable web apps.
               </p>
@@ -911,7 +911,7 @@ export default function App() {
               <div className="hero-proof">
                 <div>
                   <b>
-                    <AnimatedNumber value={2} />
+                    <AnimatedNumber value={3} />
                     <span>+</span>
                   </b>
                   <span>Years of experience</span>
