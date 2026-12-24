@@ -171,31 +171,31 @@ const projects = [
   //   url: "dukamocoffee.com",
   // },
  
-  {
-    id: "aman-ethiopia-tours",
-    name: "Aman Ethiopia Tours",
-    type: "Web / Tourism",
-    category: "TOURISM & TRAVEL BOOKING",
-    description:
-      "An award-winning licensed tour operator and e-commerce travel booking platform based in Addis Ababa, offering customizable and fixed-date expeditions across Ethiopia and East Africa, transparent USD package pricing, online cart checkout, and 1,000+ verified TripAdvisor reviews.",
-    tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-    live: "https://amanethiopiatours.com/",
-    image: "/images/amana.jpg",
-    url: "amanethiopiatours.com",
-  },
- 
   // {
-  //   id: "yama-tours-ethiopia",
-  //   name: "Yama Ethiopia Tours",
+  //   id: "aman-ethiopia-tours",
+  //   name: "Aman Ethiopia Tours",
   //   type: "Web / Tourism",
-  //   category: "TOURISM & TRAVEL AGENCY",
+  //   category: "TOURISM & TRAVEL BOOKING",
   //   description:
-  //     "A comprehensive tour operator and travel agency platform based in Addis Ababa (founded in 2009), offering custom itinerary builders, multi-day historical, cultural, festival, and trekking packages across Ethiopia, and live Google review integration.",
-  //   tags: ["Next js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
-  //   live: "https://yamatoursethiopia.com/",
-  //   image: "/images/yama.jpg",
-  //   url: "yamatoursethiopia.com",
+  //     "An award-winning licensed tour operator and e-commerce travel booking platform based in Addis Ababa, offering customizable and fixed-date expeditions across Ethiopia and East Africa, transparent USD package pricing, online cart checkout, and 1,000+ verified TripAdvisor reviews.",
+  //   tags: ["React 19", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+  //   live: "https://amanethiopiatours.com/",
+  //   image: "/images/amana.jpg",
+  //   url: "amanethiopiatours.com",
   // },
+ 
+  {
+    id: "yama-tours-ethiopia",
+    name: "Yama Ethiopia Tours",
+    type: "Web / Tourism",
+    category: "TOURISM & TRAVEL AGENCY",
+    description:
+      "A comprehensive tour operator and travel agency platform based in Addis Ababa (founded in 2009), offering custom itinerary builders, multi-day historical, cultural, festival, and trekking packages across Ethiopia, and live Google review integration.",
+    tags: ["Next js", "TypeScript", "Node.js", "Express", "MongoDB Atlas", "Mongoose"],
+    live: "https://yamatoursethiopia.com/",
+    image: "/images/yama.jpg",
+    url: "yamatoursethiopia.com",
+  },
 
   {
     id: "kiray",
