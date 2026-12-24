@@ -44,7 +44,7 @@ import {
 
 const github = "https://github.com/abdisa38"
 const resume = "/documents/Abdisa-Awel-Resume.pdf"
-const email = "abdisaawel82@gmail.com"
+const email = "hello@abdisaawel.dev"
 
 function Github({ size = 24 }: { size?: number }) {
   return (
